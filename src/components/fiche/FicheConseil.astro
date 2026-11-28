@@ -28,7 +28,7 @@ interface Props {
   zebre: { pose?: "accueil" | "conseil" | "terrain" | "reflexion"; titre: string; texte: string };
 }
 const { titre, description, chemin, h1, surtitre, fil, publie, majLe, lecture, enResume, sommaire, faq, bouton, zebre,
-  appel = "Vous avez un projet dans l'Oise ou la Somme ? Échangeons 30 minutes en visio pour le cadrer, sans engagement." } = Astro.props;
+  appel = "Vous avez un projet dans l'Oise ou la Somme ? Échangeons par téléphone ou en visio pour le cadrer, sans engagement." } = Astro.props;
 
 const date = (d: string) => new Date(`${d}T12:00:00`).toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" });
 const schema = { "@type": "Article", "headline": h1, "description": description, "datePublished": publie, ...(majLe ? { "dateModified": majLe } : {}) };
@@ -78,7 +78,7 @@ const schema = { "@type": "Article", "headline": h1, "description": description,
       <div class="appel">
         <img src="/images/avatar/avatar-zebre-accueil.webp" alt="Le Zèbre, ambassadeur DVK Studio" width="72" height="72" loading="lazy" decoding="async" class="appel-zebre" />
         <p>{appel}</p>
-        <BoutonRdv bouton={bouton}>Faire le point · 30 min</BoutonRdv>
+        <BoutonRdv bouton={bouton}>Faire le point</BoutonRdv>
       </div>
     </div>
   </div>
