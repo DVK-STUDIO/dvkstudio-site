@@ -44,6 +44,6 @@ export const site = {
     police: "PL-FR-PSC900388806",
     couverture: "monde entier hors États-Unis et Canada",
   },
-  reseaux: { instagram: "https://www.instagram.com/dvk_studio_officiel/", linkedin: "https://www.linkedin.com/company/dvk-studio/", facebook: "https://www.facebook.com/profile.php?id=61575906091084" },
+  reseaux: { instagram: "https://www.instagram.com/dvk_studio_officiel/", linkedin: "https://www.linkedin.com/company/dvk-studio/", facebook: "https://www.facebook.com/profile.php?id=61575950166978", youtube: "https://www.youtube.com/@dvk_studio_officiel" },
 };
 

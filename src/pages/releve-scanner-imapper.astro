@@ -6,8 +6,8 @@ import Processus from "../components/Processus.astro";
 import Faq from "../components/Faq.astro";
 import { site } from "../content/site";
 
-const titre = "Relevé Laser 2D/3D iMapper Racer 3 | DVK Studio";
-const description = "Relevés d'état des lieux par scanner laser iMapper Racer 3 dans l'Oise et la Somme. Plans cotés 2D/3D (DWG, DXF, PDF) livrés sous 48h à 72h.";
+const titre = "Plans 2D & visuels d'aide à la décision | DVK Studio";
+const description = "En option de votre projet travaux hemea dans l'Oise et la Somme : relevé au scanner laser, plans 2D cotés (DWG, DXF, PDF) et visuels pour décider.";
 
 const faq = [
   {
@@ -16,7 +16,7 @@ const faq = [
   },
   {
     q: "Quels formats de fichiers me livrez-vous ?",
-    r: "Vous recevez les fichiers sources vectoriels natifs .DWG et .DXF (compatibles AutoCAD, ArchiCAD, SketchUp, Revit), ainsi que des planches PDF cotées à l'échelle et, sur demande, les nuages de points ou volumes IFC."
+    r: "Vous recevez les fichiers sources vectoriels natifs .DWG et .DXF (compatibles AutoCAD, ArchiCAD, SketchUp, Revit), ainsi que des planches PDF cotées à l'échelle."
   },
   {
     q: "Combien de temps dure l'intervention sur place ?",
@@ -31,7 +31,7 @@ const faq = [
     r: "J'interviens sur l'ensemble des départements de l'Oise (60) et de la Somme (80) dans leur intégralité : Beauvais, Compiègne, Chantilly, Senlis, Creil, Clermont, Amiens, Abbeville, Montdidier, etc."
   },
   {
-    q: "Quels sont vos tarifs pour un relevé laser et plans 2D/3D ?",
+    q: "Quels sont vos tarifs pour un relevé et des plans 2D ?",
     r: "Les tarifs démarrent à un forfait fixe de 300 € HT (moins de 60 m²), puis sont dégressifs selon la surface (450 € à 580 € HT pour 60 à 120 m²). De plus, le relevé est intégralement déduit du chantier si les travaux sont réalisés avec le cadre hemea via DVK Studio."
   }
 ];
@@ -39,7 +39,7 @@ const faq = [
 const schema = {
   "@context": "https://schema.org",
   "@type": "Service",
-  "name": "Relevé d'état des lieux par scanner laser iMapper Racer 3",
+  "name": "Plans 2D et visuels d'aide à la décision",
   "provider": {
     "@type": "Person",
     "name": "Kévin DE VLIEGER",
@@ -55,12 +55,12 @@ const schema = {
 <Base titre={titre} description={description} page="releve-scanner-imapper" chemin="/releve-scanner-imapper/" donneesStructurees={schema}>
   <!-- Hero Section -->
   <header class="conteneur page-hero" style="padding-top: 56px; padding-bottom: 48px;">
-    <p class="surtitre">Relevé Laser & Plans 2D/3D · Oise (60) & Somme (80)</p>
+    <p class="surtitre">En option de votre projet travaux · Oise (60) & Somme (80)</p>
     <h1 class="titre-xl" style="margin-top: 14px; margin-bottom: 20px;">
-      Vos plans d'état des lieux cotés au millimètre.<br />Grâce au scanner laser iMapper Racer 3.
+      Des plans et des visuels<br />pour décider avant de lancer vos travaux.
     </h1>
     <p class="chapo" style="max-width: 68ch;">
-      Numérisation 360° rapide, détection immédiate des faux-équerrages et livraison sous 48 h à 72 h de vos plans vectoriels (DWG, DXF, PDF). Gagnez du temps et sécurisez votre projet de rénovation dès le départ.
+      En complément de l'accompagnement travaux hemea, je relève votre logement au scanner laser iMapper et je vous livre des plans 2D cotés (DWG, DXF, PDF) sous 48 h à 72 h, ainsi que des visuels d'aménagement pour comparer les options avant de consulter les entreprises.
     </p>
     <div class="actions" style="margin-top: 28px;">
       <BoutonRdv bouton="hero.releve" parcours="pro">Planifier un relevé ou un échange</BoutonRdv>
@@ -264,10 +264,6 @@ const schema = {
           <strong style="color: var(--dvk-text); font-size: 15px;">Option Coupes & Façades : +150 € HT</strong>
           <p style="font-size: 13.5px; color: var(--dvk-text-muted); margin-top: 6px; line-height: 1.5; margin-bottom: 0;">2 coupes altimétriques indispensables pour toitures/escaliers + élévation des façades.</p>
         </div>
-        <div style="padding: 18px; background: var(--dvk-surface); border-radius: var(--dvk-radius-sm); border: 1px solid var(--dvk-border);">
-          <strong style="color: var(--dvk-text); font-size: 15px;">Option Modélisation 3D : +250 € à 350 € HT</strong>
-          <p style="font-size: 13.5px; color: var(--dvk-text-muted); margin-top: 6px; line-height: 1.5; margin-bottom: 0;">Maquette volumique 3D prête pour SketchUp ou fichier IFC (BIM) selon la surface.</p>
-        </div>
       </div>
     </div>
 
@@ -293,7 +289,7 @@ const schema = {
 
   <!-- Section 6 : FAQ & Contact -->
   <section class="section conteneur" aria-labelledby="t-faq">
-    <h2 id="t-faq" class="titre-m" style="margin-bottom: 32px;">Questions fréquentes sur le relevé scanner laser</h2>
+    <h2 id="t-faq" class="titre-m" style="margin-bottom: 32px;">Questions fréquentes sur les plans et visuels</h2>
     <Faq questions={faq} />
     <div class="actions" style="margin-top: 36px;">
       <BoutonRdv bouton="faq.releve" parcours="pro">Réserver mon créneau ou demander un devis</BoutonRdv>
