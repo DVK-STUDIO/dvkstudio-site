@@ -48,7 +48,7 @@ const socle = [
     "knowsAbout": ["Rénovation de maison ancienne", "Rénovation énergétique", "MaPrimeRénov'", "Diagnostic de performance énergétique (DPE)", "Budget de travaux", "Consultation d'entreprises de travaux", "Plans 2D par relevé laser"],
     "areaServed": [{ "@type": "AdministrativeArea", "name": "Oise" }, { "@type": "AdministrativeArea", "name": "Somme" }, ...["Beauvais", "Compiègne", "Amiens", "Creil", "Senlis", "Chantilly"].map((name) => ({ "@type": "City", name }))],
     "founder": { "@id": PERSONNE },
-    "sameAs": [site.reseaux.linkedin, site.reseaux.instagram, site.reseaux.facebook, site.reseaux.youtube],
+    "sameAs": [site.reseaux.linkedin, site.reseaux.instagram, site.reseaux.facebook, site.reseaux.youtube, "https://www.hemea.com/fr/mandataires/kevin-de-vlieger-gannes"],
   },
   {
     "@type": "Person",
@@ -58,7 +58,7 @@ const socle = [
     "url": `${site.url}/a-propos/`,
     "worksFor": { "@id": ORG },
     "affiliation": { "@type": "Organization", "name": "hemea", "url": "https://www.hemea.com/" },
-    "sameAs": ["https://www.linkedin.com/in/dvkstudio/"],
+    "sameAs": ["https://www.linkedin.com/in/dvkstudio/", "https://www.hemea.com/fr/mandataires/kevin-de-vlieger-gannes"],
   },
   { "@type": "WebSite", "@id": SITE, "url": `${site.url}/`, "name": site.nom, "inLanguage": "fr-FR", "publisher": { "@id": ORG } },
 ];
