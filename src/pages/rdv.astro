@@ -1,0 +1,22 @@
+---
+// Lien court de prise de rendez-vous (bio Instagram, signature, supports imprimés) : dvkstudio.fr/rdv
+// Renvoie aussitôt vers la page de réservation HubSpot, en gardant l'origine du visiteur (utm_* ou site référent).
+// Redirection en JavaScript (pas de meta refresh : la cible est externe). Sans JavaScript, le bouton reste cliquable.
+import Base from "../layouts/Base.astro";
+import { RDV_BASE } from "../lib/rdv";
+---
+
+<Base titre="Prendre rendez-vous" description="Choisissez un créneau pour échanger sur votre projet de travaux dans l'Oise ou la Somme." page="rdv" chemin="/rdv/" noindex>
+  <div class="conteneur page-hero">
+    <p class="surtitre">Rendez-vous</p>
+    <h1 class="titre-xl">Ouverture de l'agenda…</h1>
+    <p class="chapo">Si la page de réservation ne s'ouvre pas, utilisez le bouton ci-dessous.</p>
+    <div class="actions"><a class="btn btn-encre" href={RDV_BASE} data-rdv="lien-court">Prendre rendez-vous</a></div>
+  </div>
+</Base>
+
+<script>
+  import { RDV_BASE, construireLienRdv, lireAttribution } from "../lib/rdv";
+  const origine = lireAttribution(location.search, document.referrer, location.pathname, location.hostname);
+  location.replace(construireLienRdv(RDV_BASE, origine, { page: "rdv", bouton: "lien-court" }));
+</script>
