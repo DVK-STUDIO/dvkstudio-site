@@ -15,7 +15,7 @@ export const site = {
     adresse: "17 Rue Machaut, 60120 Gannes, France",
     siret: "892 737 156 00026",
     siren: "892 737 156",
-    ape: "7410Z – Activités spécialisées de design",
+    ape: "7490B – Activités spécialisées, scientifiques et techniques diverses",
     debutActivite: "01/04/2026",
     tva: "FR61892737156",
   },
