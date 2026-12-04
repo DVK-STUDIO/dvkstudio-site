@@ -1,0 +1,103 @@
+---
+// Page locale : un projet de rénovation dans une ville de l'Oise ou de la Somme.
+// Contenu propre à chaque ville (urbanisme, patrimoine, conseil public), sources officielles en bas de page.
+import Base from "../../layouts/Base.astro";
+import BoutonRdv from "../../components/BoutonRdv.astro";
+import Processus from "../../components/Processus.astro";
+import Faq from "../../components/Faq.astro";
+import PremierEchange from "../../components/PremierEchange.astro";
+import { villes, type Ville } from "../../content/villes";
+
+export function getStaticPaths() {
+  return villes.map((ville) => ({ params: { ville: ville.slug }, props: { ville } }));
+}
+
+const { ville } = Astro.props as { ville: Ville };
+const autres = villes.filter((v) => v.slug !== ville.slug);
+const maj = new Date(ville.majLe).toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" });
+const schema = {
+  "@type": "Service",
+  "name": `Accompagnement de projet de rénovation à ${ville.nom}`,
+  "serviceType": "Chef de projet travaux hemea",
+  "areaServed": { "@type": "City", "name": ville.nom },
+  "description": ville.description,
+};
+---
+
+<Base titre={ville.titre} description={ville.description} page={`ville-${ville.slug}`} chemin={`/renovation/${ville.slug}/`} donneesStructurees={schema}>
+  <header class="conteneur page-hero">
+    <p class="surtitre">{ville.nom} · {ville.departement}</p>
+    <h1 class="titre-xl">{ville.h1}</h1>
+    <p class="chapo">{ville.chapo}</p>
+    <div class="actions"><BoutonRdv bouton={`ville-${ville.slug}.hero`} parcours="renover">Faire le point sur mon projet</BoutonRdv></div>
+  </header>
+
+  <section class="section conteneur" aria-labelledby="t-role">
+    <h2 id="t-role" class="titre-l" style="max-width:24ch">Mon rôle sur votre projet à {ville.nom}.</h2>
+    <div class="bloc">
+      <div><h3>Cadrer</h3><p>Comprendre votre besoin, le bien et ses contraintes, puis définir les travaux à prévoir et leur ordre.</p></div>
+      <div><h3>Estimer</h3><p>Une enveloppe indicative, avec ses hypothèses et ses limites. Ce n'est pas un devis : les devis viennent des entreprises consultées.</p></div>
+      <div><h3>Consulter</h3><p>La consultation d'entreprises labellisées hemea et le suivi du projet, en tant que chef de projet travaux hemea. Je ne réalise pas les travaux et je ne suis ni maître d'œuvre ni architecte.</p></div>
+    </div>
+  </section>
+
+  <section class="papier-2 section" aria-labelledby="t-urba">
+    <div class="conteneur texte-local">
+      <h2 id="t-urba" class="titre-l">{ville.urbanisme.titre}</h2>
+      {ville.urbanisme.paragraphes.map((p) => <p>{p}</p>)}
+      <h2 class="titre-l">{ville.patrimoine.titre}</h2>
+      {ville.patrimoine.paragraphes.map((p) => <p>{p}</p>)}
+      <h2 class="titre-l">Le conseil public gratuit à {ville.nom}</h2>
+      {ville.franceRenov.map((p) => <p>{p}</p>)}
+    </div>
+  </section>
+
+  <section class="section conteneur" aria-labelledby="t-demarche">
+    <h2 id="t-demarche" class="titre-l" style="max-width:22ch">Comment on avance.</h2>
+    <div style="margin-top:32px">
+      <Processus variant="liste" etapes={[
+        { titre: "Échange", texte: "Par téléphone ou en visio, au choix, sans engagement : votre projet, la commune du bien et votre calendrier." },
+        { titre: "Étude du besoin", texte: `Les règles qui s'appliquent à votre adresse à ${ville.nom} et les vérifications nécessaires sont précisées.` },
+        { titre: "Scénarios et enveloppe", texte: "Plusieurs pistes comparées, chacune avec ses hypothèses." },
+        { titre: "Consultation", texte: "Consultation d'entreprises labellisées hemea si vous décidez d'avancer." },
+      ]} />
+    </div>
+    <div class="actions"><BoutonRdv bouton={`ville-${ville.slug}.demarche`} parcours="renover">Faire le point sur mon projet</BoutonRdv></div>
+  </section>
+
+  <section class="papier-2 section" aria-labelledby="t-guides">
+    <div class="conteneur">
+      <h2 id="t-guides" class="titre-m">Guides utiles pour un projet à {ville.nom}</h2>
+      <ul class="liste-liens">
+        {ville.guides.map((g) => <li><a href={g.href}>{g.titre}</a></li>)}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section conteneur" aria-labelledby="t-faq">
+    <h2 id="t-faq" class="titre-m" style="margin-bottom:32px">Questions fréquentes à {ville.nom}</h2>
+    <Faq questions={ville.faq} />
+  </section>
+
+  <section class="conteneur sources" aria-labelledby="t-sources">
+    <h2 id="t-sources" class="titre-m">Sources</h2>
+    <p class="maj">Informations vérifiées le {maj}.</p>
+    <ul>
+      {ville.sources.map((s) => <li><a href={s.url} rel="noopener">{s.titre}</a></li>)}
+    </ul>
+    <p class="autres">J'interviens aussi à {autres.map((v, i) => <>{i > 0 && (i === autres.length - 1 ? " et " : ", ")}<a href={`/renovation/${v.slug}/`}>{v.nom}</a></>)}, et partout dans l'Oise et la Somme.</p>
+  </section>
+  <PremierEchange />
+</Base>
+
+<style>
+  .texte-local { max-width: 72ch; display: grid; gap: 16px; }
+  .texte-local h2 { margin-top: 24px; }
+  .texte-local h2:first-child { margin-top: 0; }
+  .liste-liens { margin-top: 20px; display: grid; gap: 10px; padding-left: 1.2em; }
+  .liste-liens a, .sources a { color: var(--dvk-primary); text-decoration: underline; text-underline-offset: 3px; }
+  .sources { padding-block: 32px 48px; font-size: 14px; color: var(--dvk-text-muted); display: grid; gap: 10px; }
+  .sources ul { display: grid; gap: 6px; padding-left: 1.2em; }
+  .maj { font-style: italic; }
+  .autres { margin-top: 12px; font-size: 16px; color: var(--dvk-text); }
+</style>

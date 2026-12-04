@@ -15,6 +15,12 @@
 4. **Plans 2D et visuels d'aide à la décision, en option (relevé iMapper Racer 3) :** plans cotés (DWG, DXF, PDF) livrés sous 48 h à 72 h, précision ±2 mm. Forfait dès 300 € HT (moins de 60 m²). Relevé 100 % déduit des travaux si le chantier est confié aux entreprises hemea via DVK Studio. −15 % pour les professionnels dès le 2e relevé. Page : https://dvkstudio.fr/releve-scanner-imapper/
 5. **Prescripteurs (agents immobiliers, chasseurs, courtiers, architectes, décorateurs) :** un relais travaux local pour les clients dont l'achat implique une rénovation. Page : https://dvkstudio.fr/professionnels/
 
+## Pages locales
+- Rénovation à Beauvais : https://dvkstudio.fr/renovation/beauvais/
+- Rénovation à Compiègne : https://dvkstudio.fr/renovation/compiegne/
+- Rénovation à Creil : https://dvkstudio.fr/renovation/creil/
+- Rénovation à Amiens : https://dvkstudio.fr/renovation/amiens/
+
 ## Guides
 - Index : https://dvkstudio.fr/blog/
 - Passoires thermiques : G interdit à la location depuis 2025, F au 1er janvier 2028 : https://dvkstudio.fr/blog/dpe-2027-passoires-thermiques-oise-somme/
