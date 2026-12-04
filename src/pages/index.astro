@@ -35,7 +35,7 @@ const faq = [
   { q: "Le premier échange m'engage-t-il ?", r: "Non. Le premier échange se fait par téléphone ou en visio, au choix, et sans engagement." },
   { q: "Une enveloppe de travaux est-elle un devis ?", r: "Une estimation est un premier repère, avec ses hypothèses et ses limites. Les devis sont établis par les entreprises consultées après étude du besoin." },
   { q: "Réalisez-vous les travaux ?", r: "Les travaux sont réalisés par les entreprises retenues. Mon rôle de chef de projet travaux hemea porte sur le cadrage, le budget estimatif et la consultation d'entreprises labellisées hemea. Le périmètre de l'accompagnement est précisé pour chaque projet." },
-  { q: "Réalisez-vous des relevés et plans 2D/3D avant travaux ?", r: "Oui. Équipé d'un scanner laser iMapper, je réalise des relevés d'état des lieux et des plans cotés 2D/3D (DWG, DXF, PDF) pour particuliers et professionnels dans l'Oise et la Somme." },
+  { q: "Réalisez-vous des relevés et plans 2D avant travaux ?", r: "Oui. Équipé d'un scanner laser iMapper, je réalise des relevés d'état des lieux et des plans cotés 2D (DWG, DXF, PDF) pour particuliers et professionnels dans l'Oise et la Somme." },
 ];
 ---
 
@@ -46,12 +46,12 @@ const faq = [
     {ambiance && <Image class="hero-fond" src={ambiance.src} alt="" widths={[640, 960, 1280, 1800]} sizes="100vw" loading="eager" fetchpriority="high" data-hero-ambiance />}
     <div class="conteneur hero-texte">
       <p class="surtitre">Chef de projet travaux hemea · Oise & Somme</p>
-      <h1 class="titre-xl">Sécurisez vos travaux, maîtrisez votre budget et vos délais.</h1>
-      <p class="chapo">Particuliers, marchands de biens et investisseurs dans l’Oise et la Somme : de la numérisation laser 2D/3D jusqu'à la livraison du chantier, je vous accompagne avec les garanties du cadre hemea (artisans audités, pénalités de retard contractuelles, compte séquestre).</p>
+      <h1 class="titre-xl">Vos travaux de rénovation, cadrés et suivis de A à Z.</h1>
+      <p class="chapo">Particuliers, marchands de biens et investisseurs dans l’Oise et la Somme : du cadrage du projet jusqu'à la livraison du chantier, je vous accompagne avec les garanties du cadre hemea (artisans audités, pénalités de retard contractuelles, compte séquestre).</p>
       <div class="actions">
         <BoutonRdv bouton="hero.rdv" parcours="renover">Faire le point sur mon projet</BoutonRdv>
         <a class="lien-soulige" href="#parcours">Choisir mon profil</a>
-        <a class="lien-soulige" href="/releve-scanner-imapper/">Relevé 3D iMapper dès 300 € HT</a>
+        <a class="lien-soulige" href="/releve-scanner-imapper/">En option : plans 2D & visuels dès 300 € HT</a>
       </div>
       <p class="hero-note">Kévin DE VLIEGER · Échange découverte par téléphone ou en visio, au choix, sans engagement.</p>
       <ul class="hero-reperes" aria-label="Votre accompagnement">
@@ -109,10 +109,10 @@ const faq = [
         <span class="parcours-suite">Sécuriser mon opération <span aria-hidden="true">→</span></span>
       </a>
       <a href="/releve-scanner-imapper/">
-        <span class="numero">03 · Relevé 2D/3D iMapper</span>
+        <span class="numero">03 · En option : plans & visuels</span>
         <h3>Scanner Laser & Plans cotés sous 48h</h3>
         <p>Plans DWG/DXF/PDF dès 300 € HT. 100 % déduit des travaux en cas de contractualisation avec le réseau hemea.</p>
-        <span class="parcours-suite">Découvrir les relevés 3D <span aria-hidden=true>→</span></span>
+        <span class="parcours-suite">Découvrir les plans & visuels <span aria-hidden=true>→</span></span>
       </a>
       <a class="nuit" href="/professionnels/">
         <span class="numero">04 · Professionnels</span>
