@@ -1,0 +1,100 @@
+---
+import FicheConseil from "../../components/fiche/FicheConseil.astro";
+import Encadre from "../../components/fiche/Encadre.astro";
+import Tableau from "../../components/fiche/Tableau.astro";
+import AmbassadorCallout from "../../components/AmbassadorCallout.astro";
+
+const enResume = [
+  "<strong>Des travaux bien documentés rassurent l'acheteur :</strong> factures détaillées, procès-verbal de réception et attestations d'assurance.",
+  "<strong>Trois garanties après travaux :</strong> parfait achèvement (1 an), bon fonctionnement (2 ans), décennale (10 ans), toutes à compter de la réception.",
+  "<strong>Vente dans les 10 ans :</strong> l'assurance dommages-ouvrage suit le bien, et l'acte de vente doit en mentionner l'existence ou l'absence.",
+  "<strong>Un dossier par chantier :</strong> devis signés, factures, PV de réception, attestations décennales des entreprises, notices des équipements.",
+  "<strong>Commencer dès le chantier :</strong> un document perdu est souvent difficile à récupérer des années plus tard.",
+];
+
+const sommaire = [
+  { id: "pourquoi", libelle: "Pourquoi documenter ses travaux" },
+  { id: "garanties", libelle: "Les garanties qui suivent le bien" },
+  { id: "dossier", libelle: "Le dossier à constituer" },
+  { id: "vente", libelle: "Au moment de vendre" },
+];
+
+const faq = [
+  { q: "Les garanties des travaux sont-elles transmises à l'acheteur ?", r: "La garantie décennale est attachée à l'ouvrage : elle bénéficie aux propriétaires successifs pendant 10 ans à compter de la réception. L'assurance dommages-ouvrage est elle aussi transmise au nouveau propriétaire en cas de vente dans ce délai." },
+  { q: "Que doit mentionner l'acte de vente ?", r: "En cas de vente dans les 10 ans suivant la réception de travaux de construction, l'acte mentionne l'existence, ou l'absence, de l'assurance dommages-ouvrage. Le notaire demande pour cela les attestations correspondantes." },
+  { q: "Combien de temps garder ses factures de travaux ?", r: "Au minimum pendant toute la durée des garanties, soit 10 ans à compter de la réception pour la décennale. Les conserver plus longtemps ne coûte rien et sert à chaque revente." },
+  { q: "Un DPE refait après travaux est-il utile ?", r: "Un DPE est obligatoire pour vendre. S'il a été établi avant vos travaux de rénovation énergétique, il ne reflète plus l'état du logement : un DPE à jour présente le bien tel qu'il est aujourd'hui." },
+];
+---
+
+<FicheConseil
+  titre="Vendre après travaux : les documents à garder | DVK Studio"
+  description="Factures, PV de réception, garanties décennale et dommages-ouvrage : les documents qui valorisent une maison rénovée au moment de la vendre. Oise et Somme."
+  chemin="/blog/vendre-maison-apres-travaux-documents-garanties/"
+  h1="Vendre une maison rénovée : les documents qui valorisent vos travaux"
+  surtitre="Valoriser son patrimoine · Vente"
+  fil="Vendre après travaux"
+  publie="2026-12-04"
+  majLe="2026-12-04"
+  lecture={5}
+  enResume={enResume}
+  sommaire={sommaire}
+  faq={faq}
+  bouton="blog_vendre_apres_travaux"
+  appel="Vous rénovez pour vendre ou pour louer dans l'Oise ou la Somme ? Échangeons par téléphone ou en visio pour cadrer les travaux et leur suivi."
+  zebre={{ pose: "conseil", titre: "Un classeur par chantier", texte: "Devis signé, facture, procès-verbal de réception et attestation décennale de chaque entreprise : rangés dès la fin du chantier, ils feront gagner du temps au notaire et de la confiance à l'acheteur." }}
+>
+  <p slot="chapo">
+    Une cuisine refaite, une toiture neuve ou une isolation récente comptent dans la valeur d'une maison, à condition de pouvoir le prouver.
+    Face à un acheteur, des travaux sans facture ni attestation d'assurance pèsent peu. Voici les garanties qui suivent le bien après travaux,
+    les documents à rassembler et ce que le notaire vous demandera au moment de la vente.
+  </p>
+
+  <h2 id="pourquoi">Pourquoi documenter ses travaux ?</h2>
+  <p>
+    L'acheteur et sa banque veulent savoir ce qui a été fait, par qui, et si c'est assuré. Des travaux réalisés par des entreprises assurées, réceptionnés et facturés poste par poste
+    se présentent comme un atout dans l'annonce et pendant la négociation. Sans ces pièces, ils deviennent au contraire une source de questions, voire un argument pour discuter le prix.
+  </p>
+
+  <h2 id="garanties">Quelles garanties suivent le bien après travaux ?</h2>
+  <p>Toutes démarrent à la réception des travaux, c'est-à-dire à la signature du procès-verbal de réception :</p>
+  <Tableau
+    legende="Les garanties après réception des travaux"
+    entetes={["Garantie", "Durée", "Ce qu'elle couvre"]}
+    lignes={[
+      ["Parfait achèvement", "1 an", "Les défauts notés au procès-verbal de réception et ceux signalés dans l'année"],
+      ["Bon fonctionnement (biennale)", "2 ans minimum", "Les équipements dissociables, qu'on peut retirer sans abîmer le bâti (un chauffe-eau, par exemple)"],
+      ["Décennale", "10 ans", "Les dommages qui compromettent la solidité du bâtiment ou le rendent impropre à son usage"],
+    ]}
+  />
+  <Encadre source="Service-public.fr, garanties après réception des travaux (F2958, vérifiée le 25 septembre 2026) et assurance dommages-ouvrage (F2032)" lien="https://www.service-public.gouv.fr/particuliers/vosdroits/F2958">
+    <p>En cas de vente dans les 10 ans suivant la réception de travaux de construction, l'assurance dommages-ouvrage est transmise au nouveau propriétaire, et l'acte de vente mentionne son existence ou son absence.</p>
+  </Encadre>
+
+  <h2 id="dossier">Quels documents rassembler ?</h2>
+  <ol>
+    <li><strong>Les devis signés et les factures détaillées</strong>, poste par poste, avec les références des matériaux et équipements posés.</li>
+    <li><strong>Le procès-verbal de réception</strong> de chaque lot, avec les éventuelles réserves et la preuve de leur levée.</li>
+    <li><strong>Les attestations d'assurance décennale</strong> de chaque entreprise, valables à la date d'ouverture du chantier.</li>
+    <li><strong>L'attestation d'assurance dommages-ouvrage</strong>, si elle a été souscrite pour des travaux qui l'exigeaient.</li>
+    <li><strong>Les autorisations d'urbanisme</strong> (déclaration préalable ou permis) et la déclaration d'achèvement des travaux.</li>
+    <li><strong>Les notices et certificats des équipements</strong> : chaudière ou pompe à chaleur, ventilation, menuiseries, avec leurs carnets d'entretien.</li>
+  </ol>
+
+  <AmbassadorCallout
+    pose="reflexion"
+    title="Vérifier l'assurance avant, pas après"
+    quote="L'attestation décennale se demande avant de signer le devis. Des années plus tard, une entreprise qui a fermé ne pourra plus vous la fournir."
+  />
+
+  <h2 id="vente">Au moment de vendre : que présenter ?</h2>
+  <p>
+    Le notaire demandera les attestations d'assurance pour les travaux de moins de 10 ans, ainsi que les autorisations d'urbanisme.
+    Préparez aussi une liste simple des travaux réalisés (nature, année, entreprise, montant) à joindre à l'annonce : elle répond aux premières questions des visiteurs.
+    Si vous avez fait des travaux de rénovation énergétique, un DPE à jour présente le logement tel qu'il est aujourd'hui, et non tel qu'il était avant les travaux.
+  </p>
+  <p>
+    Avec hemea, les entreprises sont auditées et les paiements sont débloqués étape par étape depuis un compte séquestre.
+    Profitez de chaque étape validée pour classer les pièces du lot concerné : elles seront plus simples à transmettre le jour de la vente.
+  </p>
+</FicheConseil>

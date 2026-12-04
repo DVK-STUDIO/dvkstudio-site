@@ -9,6 +9,18 @@ export const GET: APIRoute = async () => {
     <link>https://dvkstudio.fr/blog/</link>
     <language>fr</language>
     <item>
+      <title>Des travaux au printemps ? Les démarches d'urbanisme à lancer dès cet hiver</title>
+      <link>https://dvkstudio.fr/blog/autorisation-urbanisme-travaux-printemps-oise-somme/</link>
+      <description>Déclaration préalable ou permis de construire, délais d'instruction, affichage et recours : le calendrier pour lancer vos travaux au printemps dans l'Oise et la Somme.</description>
+      <pubDate>Fri, 04 Dec 2026 08:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Vendre une maison rénovée : les documents qui valorisent vos travaux</title>
+      <link>https://dvkstudio.fr/blog/vendre-maison-apres-travaux-documents-garanties/</link>
+      <description>Factures, PV de réception, garanties décennale et dommages-ouvrage : les documents qui valorisent une maison rénovée au moment de la vendre. Oise et Somme.</description>
+      <pubDate>Fri, 04 Dec 2026 08:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Visiter une maison ancienne dans l'Oise ou la Somme : ce qu'il faut vérifier avant de faire une offre</title>
       <link>https://dvkstudio.fr/blog/premiere-visite-maison-ancienne-oise-somme/</link>
       <description>Humidité, charpente, électricité, réseaux : ce qu'il faut regarder lors de la visite d'une maison ancienne dans l'Oise et la Somme avant de faire une offre.</description>

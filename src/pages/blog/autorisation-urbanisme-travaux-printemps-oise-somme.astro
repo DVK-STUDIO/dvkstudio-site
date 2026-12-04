@@ -1,0 +1,126 @@
+---
+import FicheConseil from "../../components/fiche/FicheConseil.astro";
+import Encadre from "../../components/fiche/Encadre.astro";
+import Tableau from "../../components/fiche/Tableau.astro";
+import AmbassadorCallout from "../../components/AmbassadorCallout.astro";
+
+const enResume = [
+  "<strong>L'hiver est le bon moment :</strong> les démarches et les devis se préparent pendant que les chantiers extérieurs sont au ralenti.",
+  "<strong>Déclaration préalable :</strong> 1 mois d'instruction pour un dossier complet, en général 2 mois en secteur protégé.",
+  "<strong>Permis de construire (maison individuelle) :</strong> 2 mois d'instruction, 3 mois en secteur protégé.",
+  "<strong>Dossier incomplet :</strong> la mairie a 1 mois pour le signaler et le délai ne démarre qu'au dossier complet.",
+  "<strong>Après l'accord :</strong> affichage sur le terrain, délai de recours des tiers de 2 mois, puis déclaration fiscale dans les 90 jours suivant l'achèvement.",
+];
+
+const sommaire = [
+  { id: "pourquoi", libelle: "Pourquoi s'y prendre en hiver" },
+  { id: "quelle", libelle: "Déclaration préalable ou permis" },
+  { id: "delais", libelle: "Les délais à prévoir" },
+  { id: "apres", libelle: "Après l'accord de la mairie" },
+  { id: "calendrier", libelle: "Un calendrier type" },
+];
+
+const faq = [
+  { q: "Faut-il une autorisation pour remplacer des fenêtres ?", r: "Dès que les travaux modifient l'aspect extérieur d'un bâtiment (forme, couleur ou matériau des menuiseries, par exemple), une déclaration préalable est en principe nécessaire. Le règlement d'urbanisme de la commune peut ajouter des exigences : renseignez-vous en mairie avant de commander." },
+  { q: "Quand faut-il un architecte ?", r: "Le recours à un architecte n'est jamais obligatoire pour une déclaration préalable. Pour un permis de construire, il devient obligatoire notamment quand l'agrandissement porte la surface de plancher totale au-delà de 150 m²." },
+  { q: "Que se passe-t-il si la mairie ne répond pas ?", r: "Dans la plupart des cas, l'absence de réponse à la fin du délai d'instruction vaut accord tacite. Il existe des exceptions, notamment en secteur protégé : vérifiez votre cas sur service-public.fr et demandez un certificat à la mairie." },
+  { q: "Peut-on commencer les travaux dès l'accord ?", r: "Juridiquement oui, mais un tiers peut contester l'autorisation pendant 2 mois à partir du début de l'affichage sur le terrain. Beaucoup de porteurs de projet attendent la fin de ce délai avant d'engager les travaux les plus lourds." },
+];
+---
+
+<FicheConseil
+  titre="Travaux au printemps : vos démarches dès l'hiver | DVK Studio"
+  description="Déclaration préalable ou permis de construire, délais d'instruction, affichage et recours : le calendrier pour lancer vos travaux au printemps dans l'Oise et la Somme."
+  chemin="/blog/autorisation-urbanisme-travaux-printemps-oise-somme/"
+  h1="Des travaux au printemps ? Les démarches d'urbanisme à lancer dès cet hiver"
+  surtitre="Préparer ses travaux · Démarches"
+  fil="Démarches d'urbanisme"
+  publie="2026-12-04"
+  majLe="2026-12-04"
+  lecture={6}
+  enResume={enResume}
+  sommaire={sommaire}
+  faq={faq}
+  bouton="blog_urbanisme_printemps"
+  appel="Un projet d'extension, de ravalement ou de changement de menuiseries pour le printemps ? Échangeons par téléphone ou en visio pour caler le calendrier des démarches et des devis."
+  zebre={{ pose: "conseil", titre: "Le dossier complet, c'est le vrai départ", texte: "Le délai d'instruction ne court qu'à partir du dossier complet. Une pièce manquante peut vous faire perdre un mois : relisez la liste des pièces avant le dépôt." }}
+>
+  <p slot="chapo">
+    Une extension, un ravalement, de nouvelles fenêtres ou une véranda pour le printemps ? Dans l'Oise comme dans la Somme, ces travaux passent souvent par une autorisation d'urbanisme.
+    Entre l'instruction du dossier, l'affichage et le délai de recours des tiers, il faut compter plusieurs mois avant de démarrer sereinement.
+    Voici quelle autorisation demander, les délais officiels et un calendrier type pour être prêt au retour des beaux jours.
+  </p>
+
+  <h2 id="pourquoi">Pourquoi lancer les démarches en hiver ?</h2>
+  <p>
+    Les travaux extérieurs (maçonnerie, couverture, enduits) se font de préférence hors gel. Le printemps est donc une période chargée pour les artisans.
+    Si l'autorisation, les plans et les devis sont prêts en fin d'hiver, vous pouvez réserver un créneau dans leur planning au lieu d'attendre l'été.
+  </p>
+
+  <h2 id="quelle">Déclaration préalable ou permis de construire : laquelle demander ?</h2>
+  <p>La déclaration préalable concerne les travaux qui ne relèvent pas du permis de construire. Pour une maison existante, les cas les plus fréquents sont :</p>
+  <Tableau
+    legende="Autorisation selon le type de travaux (maison individuelle)"
+    entetes={["Travaux", "Autorisation en principe"]}
+    lignes={[
+      ["Modification de l'aspect extérieur (menuiseries, façade, toiture, ravalement)", "Déclaration préalable"],
+      ["Extension de plus de 5 m² et jusqu'à 40 m² en zone urbaine d'un PLU", "Déclaration préalable"],
+      ["Extension de plus de 40 m² en zone urbaine d'un PLU", "Permis de construire"],
+      ["Changement de destination (grange transformée en logement, par exemple)", "Déclaration préalable, ou permis si la structure ou la façade est modifiée"],
+    ]}
+  />
+  <p>
+    Hors zone urbaine d'un PLU, les seuils sont plus bas. Et si l'agrandissement porte la surface de plancher totale au-delà de 150 m², le dossier de permis doit être établi par un architecte.
+    Le règlement d'urbanisme de votre commune peut aussi imposer des matériaux ou des teintes : consultez-le en mairie ou sur le Géoportail de l'urbanisme avant de faire chiffrer.
+  </p>
+  <Encadre source="Service-public.fr, autorisation d'urbanisme pour un agrandissement (F36777) et recours à l'architecte (F20568)" lien="https://www.service-public.gouv.fr/particuliers/vosdroits/F36777">
+    <p>En zone urbaine d'un PLU, une extension de plus de 5 m² est soumise à déclaration préalable jusqu'à 40 m², et à permis de construire au-delà. Le recours à un architecte n'est jamais obligatoire pour une déclaration préalable.</p>
+  </Encadre>
+
+  <h2 id="delais">Quels délais d'instruction prévoir ?</h2>
+  <Tableau
+    legende="Délais d'instruction pour un dossier complet"
+    entetes={["Autorisation", "Cas général", "Secteur protégé"]}
+    lignes={[
+      ["Déclaration préalable", "1 mois", "2 mois en général"],
+      ["Permis de construire (maison individuelle)", "2 mois", "3 mois"],
+    ]}
+  />
+  <p>
+    Si le dossier est incomplet, la mairie dispose d'un mois pour vous le signaler. Vous avez alors trois mois pour fournir les pièces manquantes, et le délai d'instruction ne démarre qu'à réception du dossier complet.
+    Les centres anciens et les abords de monuments historiques sont souvent en secteur protégé : l'avis de l'Architecte des Bâtiments de France allonge alors l'instruction et peut orienter le choix des matériaux.
+  </p>
+  <Encadre source="Service-public.fr, déclaration préalable de travaux (F17578, vérifiée le 22 octobre 2026) et permis de construire (F1986, vérifiée le 13 février 2026)" lien="https://www.service-public.gouv.fr/particuliers/vosdroits/F1986">
+    <p>Les délais d'instruction partent du dépôt d'un dossier complet en mairie. Le permis de construire est valable 3 ans et peut être prolongé deux fois d'un an.</p>
+  </Encadre>
+
+  <AmbassadorCallout
+    pose="reflexion"
+    title="Chiffrer pendant l'instruction"
+    quote="Pendant que la mairie instruit le dossier, on consulte les entreprises. À l'accord, les devis détaillés sont déjà sur la table."
+  />
+
+  <h2 id="apres">Que faire après l'accord de la mairie ?</h2>
+  <ol>
+    <li><strong>Afficher l'autorisation sur le terrain :</strong> un panneau de plus de 80 cm, lisible depuis la voie publique, maintenu pendant toute la durée du chantier.</li>
+    <li><strong>Tenir compte du délai de recours :</strong> un tiers peut contester l'autorisation pendant 2 mois à partir du premier jour d'affichage continu sur le terrain.</li>
+    <li><strong>Déclarer l'achèvement :</strong> pour les autorisations déposées depuis le 1<sup>er</sup> septembre 2022, une déclaration est à faire dans les 90 jours suivant l'achèvement des travaux, dans votre espace sécurisé impots.gouv.fr (service « Biens immobiliers »). Elle sert au calcul de la taxe d'aménagement.</li>
+  </ol>
+
+  <h2 id="calendrier">Un calendrier type pour des travaux au printemps</h2>
+  <Tableau
+    legende="Exemple de calendrier pour une déclaration préalable hors secteur protégé"
+    entetes={["Période", "Étape"]}
+    lignes={[
+      ["Décembre", "Définir le projet, relever les surfaces, consulter le règlement d'urbanisme"],
+      ["Janvier", "Déposer la déclaration préalable, consulter les entreprises"],
+      ["Février", "Accord de la mairie (1 mois pour un dossier complet), affichage sur le terrain"],
+      ["Février à avril", "Délai de recours des tiers, choix des devis, planning du chantier"],
+      ["Avril-mai", "Démarrage des travaux"],
+    ]}
+  />
+  <p>
+    Pour un permis de construire ou un secteur protégé, décalez ce calendrier d'un à deux mois.
+    Dans le cadre hemea, les entreprises sont auditées et les paiements passent par un compte séquestre, débloqué étape par étape : le planning prévu se suit poste par poste, sans acompte versé dans l'urgence.
+  </p>
+</FicheConseil>
