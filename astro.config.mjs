@@ -30,5 +30,5 @@ export default defineConfig({
   build: { format: "directory" },
   compressHTML: true,
   vite: { plugins: [standinsSeulementEnDev()] },
-  integrations: [sitemap({ filter: (page) => !/\/(merci|404)\/?$/.test(page) && !horsPlan.some((p) => page.endsWith(p)) })],
+  integrations: [sitemap({ filter: (page) => !/\/(merci|404|rdv)\/?$/.test(page) && !horsPlan.some((p) => page.endsWith(p)) })],
 });
