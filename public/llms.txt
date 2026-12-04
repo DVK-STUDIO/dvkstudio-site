@@ -1,6 +1,6 @@
 # DVK Studio — Kévin DE VLIEGER
 
-> Chef de projet travaux hemea dans l'Oise (60) et la Somme (80). Cadrage de projets de rénovation, budget indicatif, consultation d'entreprises labellisées hemea, et relevés laser 2D/3D par scanner iMapper Racer 3.
+> Chef de projet travaux hemea dans l'Oise (60) et la Somme (80). Cadrage de projets de rénovation, budget indicatif, consultation d'entreprises labellisées hemea, et en option, plans 2D et visuels d'aide à la décision (relevé laser iMapper Racer 3).
 
 ## Identité
 - **Nom commercial :** DVK Studio (entrepreneur individuel Kévin DE VLIEGER, SIRET 892 737 156 00026)
@@ -12,7 +12,7 @@
 1. **Rénovation pour particuliers :** de la définition du besoin à la consultation d'au moins deux entreprises labellisées hemea (auditées sur 30 critères), avec le cadre hemea : pénalités de retard contractuelles et paiements sécurisés sur compte séquestre. Page : https://dvkstudio.fr/travaux/
 2. **Avant d'acheter :** anticiper les travaux et le budget d'un bien à rénover avant de s'engager. Page : https://dvkstudio.fr/acquereurs/
 3. **Investisseurs et marchands de biens :** cadrage d'opérations de rénovation lourdes (cœur de cible 80 000 € à 120 000 € et plus), calendrier contractuel et devis comparés. Page : https://dvkstudio.fr/investisseurs/
-4. **Relevé laser et plans 2D/3D (iMapper Racer 3) :** plans cotés (DWG, DXF, PDF) livrés sous 48 h à 72 h, précision ±2 mm. Forfait dès 300 € HT (moins de 60 m²). Relevé 100 % déduit des travaux si le chantier est confié aux entreprises hemea via DVK Studio. −15 % pour les professionnels dès le 2e relevé. Page : https://dvkstudio.fr/releve-scanner-imapper/
+4. **Plans 2D et visuels d'aide à la décision, en option (relevé iMapper Racer 3) :** plans cotés (DWG, DXF, PDF) livrés sous 48 h à 72 h, précision ±2 mm. Forfait dès 300 € HT (moins de 60 m²). Relevé 100 % déduit des travaux si le chantier est confié aux entreprises hemea via DVK Studio. −15 % pour les professionnels dès le 2e relevé. Page : https://dvkstudio.fr/releve-scanner-imapper/
 5. **Prescripteurs (agents immobiliers, chasseurs, courtiers, architectes, décorateurs) :** un relais travaux local pour les clients dont l'achat implique une rénovation. Page : https://dvkstudio.fr/professionnels/
 
 ## Guides
