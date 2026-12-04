@@ -8,6 +8,7 @@ import frauncesLatin from "@fontsource/fraunces/files/fraunces-latin-500-normal.
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
 import { site } from "../content/site";
+import { existsSync } from "node:fs";
 
 interface Props {
   titre: string;
@@ -27,6 +28,9 @@ const ORG = `${site.url}/#organisation`;
 const PERSONNE = `${site.url}/#kevin-de-vlieger`;
 const SITE = `${site.url}/#site`;
 const IMAGE_PARTAGE = "https://dvkstudio.fr/images/og-dvk-studio.jpg";
+// Un guide a sa propre image de partage si scripts/og-images.py l'a générée (public/images/og/<slug>.jpg).
+const slugGuide = chemin.match(/^\/blog\/([^/]+)\/?$/)?.[1];
+const imagePage = slugGuide && existsSync(`public/images/og/${slugGuide}.jpg`) ? `${site.url}/images/og/${slugGuide}.jpg` : IMAGE_PARTAGE;
 const socle = [
   {
     "@type": "ProfessionalService",
@@ -39,6 +43,9 @@ const socle = [
     "email": site.email,
     "description": "Kévin DE VLIEGER, chef de projet travaux hemea dans l'Oise et la Somme : cadrage, budget indicatif et consultation d'entreprises pour vos travaux de rénovation, en option, plans 2D et visuels d'aide à la décision.",
     "address": { "@type": "PostalAddress", "streetAddress": "17 Rue Machaut", "postalCode": "60120", "addressLocality": "Gannes", "addressRegion": "Hauts-de-France", "addressCountry": "FR" },
+    "geo": { "@type": "GeoCoordinates", "latitude": 49.570832, "longitude": 2.419905 },
+    "hasMap": "https://maps.google.com/?cid=16683058456804135164",
+    "knowsAbout": ["Rénovation de maison ancienne", "Rénovation énergétique", "MaPrimeRénov'", "Diagnostic de performance énergétique (DPE)", "Budget de travaux", "Consultation d'entreprises de travaux", "Plans 2D par relevé laser"],
     "areaServed": [{ "@type": "AdministrativeArea", "name": "Oise" }, { "@type": "AdministrativeArea", "name": "Somme" }, ...["Beauvais", "Compiègne", "Amiens", "Creil", "Senlis", "Chantilly"].map((name) => ({ "@type": "City", name }))],
     "founder": { "@id": PERSONNE },
     "sameAs": [site.reseaux.linkedin, site.reseaux.instagram, site.reseaux.facebook, site.reseaux.youtube],
@@ -50,6 +57,7 @@ const socle = [
     "jobTitle": "Chef de projet travaux hemea",
     "url": `${site.url}/a-propos/`,
     "worksFor": { "@id": ORG },
+    "affiliation": { "@type": "Organization", "name": "hemea", "url": "https://www.hemea.com/" },
     "sameAs": ["https://www.linkedin.com/in/dvkstudio/"],
   },
   { "@type": "WebSite", "@id": SITE, "url": `${site.url}/`, "name": site.nom, "inLanguage": "fr-FR", "publisher": { "@id": ORG } },
@@ -60,7 +68,7 @@ const propre = (() => {
   const { "@context": _c, ...s } = donneesStructurees as Record<string, any>;
   if (s["@type"] === "ProfessionalService") return []; // déjà décrit par le socle
   if (s["@type"] === "Article") {
-    return [{ ...s, "author": { "@id": PERSONNE }, "publisher": { "@id": ORG }, "image": s.image ?? IMAGE_PARTAGE,
+    return [{ ...s, "author": { "@id": PERSONNE }, "publisher": { "@id": ORG }, "image": s.image ?? imagePage,
       "mainEntityOfPage": canonique, "dateModified": s.dateModified ?? s.datePublished, "inLanguage": "fr-FR" }];
   }
   if (s["@type"] === "Service") return [{ ...s, "provider": { "@id": ORG } }];
@@ -93,20 +101,20 @@ const schemaFinal = { "@context": "https://schema.org", "@graph": [...socle, ...
     <link rel="preload" href={frauncesLatin} as="font" type="font/woff2" crossorigin />
     {noindex && <meta name="robots" content="noindex,nofollow" />}
     <script type="application/ld+json" set:html={JSON.stringify(schemaFinal)}></script>
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content={slugGuide ? "article" : "website"} />
     <meta property="og:title" content={titreComplet} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonique} />
     <meta property="og:locale" content="fr_FR" />
     <meta property="og:site_name" content="DVK Studio" />
-    <meta property="og:image" content="https://dvkstudio.fr/images/og-dvk-studio.jpg" />
+    <meta property="og:image" content={imagePage} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="DVK Studio — Kévin DE VLIEGER, chef de projet travaux hemea dans l'Oise et la Somme" />
+    <meta property="og:image:alt" content={imagePage === IMAGE_PARTAGE ? "DVK Studio — Kévin DE VLIEGER, chef de projet travaux hemea dans l'Oise et la Somme" : titre} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={titreComplet} />
     <meta name="twitter:description" content={description} />
-    <meta name="twitter:image" content="https://dvkstudio.fr/images/og-dvk-studio.jpg" />
+    <meta name="twitter:image" content={imagePage} />
     <meta name="theme-color" content="#1c1c1c" />
     <link rel="icon" href="/favicon.ico" sizes="any" />
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
