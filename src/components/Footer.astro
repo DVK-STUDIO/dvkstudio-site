@@ -1,6 +1,7 @@
 ---
 import { site } from "../content/site";
 import { navigation } from "../content/navigation";
+import { villes } from "../content/villes";
 const e = site.editeur;
 ---
 
@@ -20,6 +21,9 @@ const e = site.editeur;
         <a href={site.telephoneLien}>{site.telephone}</a>
         <a href={`mailto:${site.email}`}>{site.email}</a>
       </p>
+      <nav class="pied-liens" aria-label="Villes">
+        {villes.map((v) => <a href={`/renovation/${v.slug}/`}>Rénovation à {v.nom}</a>)}
+      </nav>
       <nav class="pied-liens pied-reseaux" aria-label="Réseaux sociaux">
         <a href={site.reseaux.instagram} rel="noopener">Instagram</a>
         <a href={site.reseaux.facebook} rel="noopener">Facebook</a>

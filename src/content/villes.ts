@@ -1,0 +1,217 @@
+// Pages locales (Beauvais, Compiègne, Creil, Amiens). Chaque fait local est relié à sa source officielle,
+// vérifiée le 5 décembre 2026. À revérifier dans la routine hebdomadaire des articles.
+export interface Source { titre: string; url: string; }
+export interface Ville {
+  slug: string;
+  nom: string;
+  departement: "Oise (60)" | "Somme (80)";
+  interco: string;
+  titre: string;
+  description: string;
+  h1: string;
+  chapo: string;
+  urbanisme: { titre: string; paragraphes: string[] };
+  patrimoine: { titre: string; paragraphes: string[] };
+  franceRenov: string[];
+  guides: { titre: string; href: string }[];
+  faq: { q: string; r: string }[];
+  sources: Source[];
+  majLe: string;
+}
+
+const ABF: Source = { titre: "Ministère de la Culture : réaliser des travaux en abords d'un monument historique", url: "https://www.culture.gouv.fr/Thematiques/Monuments-Sites/Interventions-demarches/Realiser-des-travaux-en-abords-d-un-monument-historique" };
+const ATLAS: Source = { titre: "Atlas des patrimoines (ministère de la Culture)", url: "https://atlas.patrimoines.culture.fr/" };
+const GPU: Source = { titre: "Géoportail de l'urbanisme", url: "https://www.geoportail-urbanisme.gouv.fr/" };
+const FRANCE_RENOV: Source = { titre: "Service-Public.fr : contacter un conseiller France Rénov'", url: "https://www.service-public.gouv.fr/particuliers/actualites/A17762" };
+const ADIL60: Source = { titre: "ADIL de l'Oise : le conseil France Rénov' dans l'Oise", url: "https://www.anil.org/adil-60/notre-expertise/france-renov/" };
+
+const guidesCommuns = [
+  { titre: "Des travaux au printemps ? Les démarches d'urbanisme à lancer dès l'hiver", href: "/blog/autorisation-urbanisme-travaux-printemps-oise-somme/" },
+  { titre: "Réserve pour imprévus : le poste qui protège votre budget", href: "/blog/reserve-imprevus-budget-travaux-renovation/" },
+];
+
+export const villes: Ville[] = [
+  {
+    slug: "beauvais",
+    nom: "Beauvais",
+    departement: "Oise (60)",
+    interco: "Agglomération du Beauvaisis",
+    titre: "Rénovation à Beauvais : préparer vos travaux",
+    description: "Rénover une maison ou un appartement à Beauvais : cadrage, budget indicatif et entreprises labellisées hemea, avec les démarches locales à connaître.",
+    h1: "Préparer une rénovation à Beauvais.",
+    chapo: "Achat d'une maison à rénover, rénovation énergétique ou réagencement : à Beauvais comme dans le reste du Beauvaisis, un projet bien préparé commence par les règles du terrain et un budget dont les hypothèses sont claires.",
+    urbanisme: {
+      titre: "Le document d'urbanisme passe à l'échelle de l'agglomération",
+      paragraphes: [
+        "Depuis le 1er juillet 2021, l'Agglomération du Beauvaisis porte la compétence du plan local d'urbanisme. Elle prépare un PLUi valant programme local de l'habitat et plan de mobilité (PLUi-HM), dont le projet a été arrêté le 12 décembre 2024.",
+        "Avant de déposer une déclaration préalable ou un permis, vérifiez quel règlement s'applique à votre parcelle à la date du dépôt : le site dédié de l'agglomération et le Géoportail de l'urbanisme publient les documents en vigueur.",
+      ],
+    },
+    patrimoine: {
+      titre: "Près d'un monument historique, l'avis de l'ABF compte",
+      paragraphes: [
+        "Beauvais compte plusieurs monuments historiques. Dans leurs abords, les travaux qui modifient l'aspect extérieur d'un bâtiment (façade, toiture, menuiseries) demandent l'accord de l'architecte des Bâtiments de France.",
+        "L'Atlas des patrimoines indique en quelques secondes si une adresse est concernée. Mieux vaut le savoir avant de choisir des fenêtres ou une isolation par l'extérieur.",
+      ],
+    },
+    franceRenov: [
+      "Dans l'Oise, le conseil France Rénov' est assuré par l'ADIL de l'Oise, dont le siège est à Beauvais, 17 rue Jean Racine. Les rendez-vous se prennent par téléphone (03 44 48 61 30) ou en ligne.",
+      "Ce conseil public et gratuit vous aide à repérer les aides mobilisables. Mon rôle est complémentaire : cadrer le projet, estimer une enveloppe et consulter des entreprises labellisées hemea.",
+    ],
+    guides: [
+      { titre: "Rénover une maison ancienne dans l'Oise et la Somme : prix et aides", href: "/blog/renover-maison-ancienne-oise-somme-guide-2026/" },
+      { titre: "Visiter une maison ancienne : ce qu'il faut vérifier", href: "/blog/premiere-visite-maison-ancienne-oise-somme/" },
+      ...guidesCommuns,
+    ],
+    faq: [
+      { q: "Intervenez-vous à Beauvais et dans les communes du Beauvaisis ?", r: "Oui. Je suis basé à Gannes, dans l'Oise, et j'accompagne les projets à Beauvais comme dans le reste de l'Oise et de la Somme." },
+      { q: "Quel règlement d'urbanisme s'applique à mon projet à Beauvais ?", r: "Celui en vigueur à la date de votre dépôt. L'Agglomération du Beauvaisis prépare un PLUi-HM : vérifiez le document applicable sur son site dédié ou sur le Géoportail de l'urbanisme." },
+      { q: "Faut-il passer par France Rénov' en plus de vous ?", r: "C'est conseillé si vous visez des aides à la rénovation énergétique. Le conseil France Rénov' est public et gratuit ; mon accompagnement porte sur le cadrage, le budget et la consultation d'entreprises." },
+    ],
+    sources: [
+      { titre: "Agglomération du Beauvaisis : PADD du PLUi-HM (compétence PLU depuis le 1er juillet 2021)", url: "https://plui.beauvaisis.fr/wp-content/uploads/2023/10/PADD_PLUI_CAB_octobre-2023.pdf" },
+      { titre: "Agglomération du Beauvaisis : arrêté d'enquête publique (projet arrêté le 12 décembre 2024)", url: "https://plui.beauvaisis.fr/wp-content/uploads/2025/05/Arrete-douverture-denquete-publique-vise-Prefecture.pdf" },
+      ADIL60, ABF, ATLAS, GPU, FRANCE_RENOV,
+    ],
+    majLe: "2026-12-05",
+  },
+  {
+    slug: "compiegne",
+    nom: "Compiègne",
+    departement: "Oise (60)",
+    interco: "Agglomération de la Région de Compiègne",
+    titre: "Rénovation à Compiègne : préparer vos travaux",
+    description: "Rénover à Compiègne : centre-ville protégé, avis de l'ABF, aides locales. Cadrage, budget indicatif et entreprises labellisées hemea.",
+    h1: "Préparer une rénovation à Compiègne.",
+    chapo: "À Compiègne, une grande partie du centre-ville est protégée. Pour une façade, une toiture ou des menuiseries, les règles patrimoniales se regardent avant le devis, pas après.",
+    urbanisme: {
+      titre: "Un centre-ville protégé à double titre",
+      paragraphes: [
+        "Le centre urbain de Compiègne est un site inscrit. Il est aussi couvert par la ZPPAUP de Compiègne, créée le 24 avril 2006, devenue site patrimonial remarquable avec la loi du 7 juillet 2016. Quand les deux protections se superposent, c'est le règlement de la ZPPAUP qui s'applique.",
+        "Dans un site patrimonial remarquable, la plupart des travaux extérieurs sont soumis à l'accord de l'architecte des Bâtiments de France. Le délai d'instruction d'une déclaration préalable y est de deux mois.",
+      ],
+    },
+    patrimoine: {
+      titre: "Ce que cela change pour votre projet",
+      paragraphes: [
+        "La commune compte plus de 40 monuments historiques classés ou inscrits. Matériaux, teintes, forme des fenêtres, isolation par l'extérieur : ces choix se valident tôt, avec les règles du secteur.",
+        "L'Atlas des patrimoines montre si votre adresse est dans le périmètre. L'unité départementale de l'architecture et du patrimoine peut être consultée en amont sur une esquisse.",
+      ],
+    },
+    franceRenov: [
+      "Un espace conseil France Rénov' est installé à Compiègne, 6 quai de la République. Dans tout l'Oise, le conseil France Rénov' est déployé par l'ADIL de l'Oise.",
+      "L'Agglomération de la Région de Compiègne a reconduit en 2026 ses dispositifs d'aide à l'amélioration de l'habitat, en complément des aides de l'Anah : renseignez-vous avant de signer un devis.",
+    ],
+    guides: [
+      { titre: "Rénover une maison ancienne dans l'Oise et la Somme : prix et aides", href: "/blog/renover-maison-ancienne-oise-somme-guide-2026/" },
+      { titre: "Remplacer sa chaudière par une pompe à chaleur : aides et démarches", href: "/blog/remplacement-chauffage-pompe-a-chaleur-aides-oise-somme/" },
+      ...guidesCommuns,
+    ],
+    faq: [
+      { q: "Mon logement est dans le centre de Compiègne : quelles autorisations prévoir ?", r: "S'il est dans le site patrimonial remarquable, la plupart des travaux extérieurs passent par une autorisation soumise à l'accord de l'architecte des Bâtiments de France. Vérifiez votre adresse sur l'Atlas des patrimoines avant de demander des devis." },
+      { q: "Peut-on isoler par l'extérieur dans le centre de Compiègne ?", r: "Cela dépend du règlement du secteur et de l'avis de l'architecte des Bâtiments de France. C'est un point à poser avant de comparer des solutions, car il change le type de travaux et le budget." },
+      { q: "Intervenez-vous dans les communes de l'agglomération ?", r: "Oui. J'accompagne les projets à Compiègne comme dans le reste de l'Oise et de la Somme." },
+    ],
+    sources: [
+      { titre: "Préfecture de l'Oise : fiche du site inscrit « Centre urbain de Compiègne » (ZPPAUP du 24/04/2006)", url: "https://www.oise.gouv.fr/contenu/telechargement/69024/418663/file/Chap%20II%20-Annexe%2002%20-%20Centre%20urbain%20de%20Compi%C3%A8gne.pdf" },
+      { titre: "Sites & Cités remarquables : repères sur la loi LCAP du 7 juillet 2016", url: "https://sites-cites.fr/app/uploads/2020/12/Reperes-loi-LCAP-promulguee-7-juillet-2016-JO-du-8-juillet.pdf" },
+      { titre: "Ministère de la Culture : réaliser des travaux dans un site patrimonial remarquable", url: "https://www.culture.gouv.fr/Thematiques/Monuments-Sites/Interventions-demarches/Travaux-sur-un-objet-un-immeuble-un-espace/Realiser-des-travaux-dans-un-site-patrimonial-remarquable" },
+      { titre: "Ministère de la Culture : délais d'instruction en espace protégé", url: "https://www.culture.gouv.fr/catalogue-des-demarches-et-subventions/mes-travaux-en-site-protege/foire-aux-questions" },
+      { titre: "Annuaire de l'administration : espace conseil France Rénov' de Compiègne", url: "https://www.pour-les-personnes-agees.gouv.fr/annuaire-france-renov/oise-60" },
+      { titre: "La Gazette France : l'ARC reconduit ses aides à l'amélioration de l'habitat en 2026", url: "https://www.lagazettefrance.fr/article/compiegne-la-ville-reconduit-ses-dispositifs-d-aide-a-l-amelioration-de-l-habitat" },
+      ADIL60, ATLAS, FRANCE_RENOV,
+    ],
+    majLe: "2026-12-05",
+  },
+  {
+    slug: "creil",
+    nom: "Creil",
+    departement: "Oise (60)",
+    interco: "Agglomération Creil Sud Oise",
+    titre: "Rénovation à Creil : préparer vos travaux",
+    description: "Rénover à Creil : PLU communal, sous-sol à vérifier en centre-ville, conseil France Rénov'. Cadrage, budget indicatif et entreprises hemea.",
+    h1: "Préparer une rénovation à Creil.",
+    chapo: "À Creil, certains projets demandent de regarder sous les pieds avant de regarder les devis. Extension, sous-sol, reprise de structure : le terrain fait partie du cadrage.",
+    urbanisme: {
+      titre: "Un PLU communal, régulièrement modifié",
+      paragraphes: [
+        "Creil dispose de son propre plan local d'urbanisme, approuvé en décembre 2018 puis modifié à plusieurs reprises. La commune fait partie de l'Agglomération Creil Sud Oise depuis le 1er janvier 2017.",
+        "Le règlement applicable est celui en vigueur à la date de votre dépôt : il se consulte sur le site de la ville et sur le Géoportail de l'urbanisme.",
+      ],
+    },
+    patrimoine: {
+      titre: "Cavités et mouvements de terrain : un point à vérifier",
+      paragraphes: [
+        "Le rapport de présentation du PLU de Creil indique que les cavités et les mouvements de terrain (glissements, éboulements, effondrements) se concentrent dans le centre-ville, au sud de l'Oise.",
+        "Pour une extension, un terrassement ou une reprise de structure dans ce secteur, une étude de sol peut être nécessaire avant tout budget. Je le signale dès le cadrage : aucune enveloppe n'est avancée sans cette vérification.",
+      ],
+    },
+    franceRenov: [
+      "Dans l'Oise, le conseil France Rénov' est déployé par l'ADIL de l'Oise. Les rendez-vous se prennent auprès de son siège à Beauvais (03 44 48 61 30) ou en ligne, pour un conseil public et gratuit.",
+      "Vous pouvez aussi joindre un conseiller France Rénov' au 0 808 800 700, du lundi au vendredi.",
+    ],
+    guides: [
+      { titre: "Abattre une cloison, ouvrir sa cuisine : mur porteur ou non", href: "/blog/abattre-cloison-ouvrir-cuisine-mur-porteur/" },
+      { titre: "Visiter une maison ancienne : ce qu'il faut vérifier", href: "/blog/premiere-visite-maison-ancienne-oise-somme/" },
+      ...guidesCommuns,
+    ],
+    faq: [
+      { q: "Mon terrain est dans le centre de Creil : faut-il une étude de sol ?", r: "Pour une extension, un terrassement ou une reprise de structure, c'est à envisager : le PLU signale des cavités et des mouvements de terrain dans le centre-ville au sud de l'Oise. Le besoin se précise au cadrage, avant tout budget." },
+      { q: "Quel document d'urbanisme s'applique à Creil ?", r: "Le PLU de la ville de Creil, dans sa version en vigueur à la date de votre dépôt. Il se consulte sur le site de la ville et sur le Géoportail de l'urbanisme." },
+      { q: "Intervenez-vous dans les communes de l'Agglomération Creil Sud Oise ?", r: "Oui. J'accompagne les projets à Creil comme dans le reste de l'Oise et de la Somme." },
+    ],
+    sources: [
+      { titre: "Ville de Creil : règlement du PLU (approuvé le 10 décembre 2018, modifications)", url: "https://www.creil.fr/files/2024/URBANISME/2-Reglement-PLU-Creil.pdf" },
+      { titre: "Ville de Creil : additif au rapport de présentation du PLU (cavités et mouvements de terrain)", url: "https://www.creil.fr/files/Creil-quotidien/urbanisme/plu/7.rapport-de-presentation_additif-MS-n5.pdf" },
+      { titre: "Préfecture de l'Oise : présentation de la commune de Creil (ACSO depuis le 1er janvier 2017)", url: "https://www.oise.gouv.fr/contenu/telechargement/81676/595696/file/Rapport.pdf" },
+      ADIL60, FRANCE_RENOV, GPU,
+    ],
+    majLe: "2026-12-05",
+  },
+  {
+    slug: "amiens",
+    nom: "Amiens",
+    departement: "Somme (80)",
+    interco: "Amiens Métropole",
+    titre: "Rénovation à Amiens : préparer vos travaux",
+    description: "Rénover une maison à Amiens : nouveau PLU, secteurs protégés, conseil France Rénov'. Cadrage, budget indicatif et entreprises hemea.",
+    h1: "Préparer une rénovation à Amiens.",
+    chapo: "Maison amiénoise, appartement ou achat à rénover : à Amiens, le projet se prépare avec le nouveau PLU de la ville et, selon l'adresse, les règles patrimoniales.",
+    urbanisme: {
+      titre: "Un nouveau PLU depuis décembre 2025",
+      paragraphes: [
+        "Le conseil municipal d'Amiens a adopté un nouveau plan local d'urbanisme le 11 décembre 2025. Il remplace le PLU approuvé en 2006.",
+        "Si vous aviez préparé un projet avec l'ancien règlement, relisez les règles de votre zone avant de déposer : hauteurs, emprise, aspect extérieur ou stationnement peuvent avoir changé.",
+      ],
+    },
+    patrimoine: {
+      titre: "Façades et toitures : vérifiez votre adresse",
+      paragraphes: [
+        "Plusieurs secteurs d'Amiens sont protégés au titre des sites ou des abords de monuments historiques. Dans ces périmètres, les travaux qui modifient l'aspect extérieur demandent l'avis ou l'accord de l'architecte des Bâtiments de France.",
+        "L'Atlas des patrimoines indique si votre adresse est concernée. Le guide sur la maison amiénoise détaille les points de vigilance propres à ce type de maison.",
+      ],
+    },
+    franceRenov: [
+      "À Amiens, un espace conseil France Rénov' accueille le public au 93 rue du Hocquet (03 22 97 40 40). Le conseil y est public et gratuit.",
+      "Mon rôle est complémentaire : cadrer le projet, estimer une enveloppe et consulter des entreprises labellisées hemea.",
+    ],
+    guides: [
+      { titre: "Rénover une maison amiénoise : préserver le cachet, améliorer le confort", href: "/blog/renovation-maison-amienoise-somme/" },
+      { titre: "MaPrimeRénov' rénovation d'ampleur : conditions et démarches", href: "/blog/maprimerenov-renovation-ampleur-oise-somme/" },
+      ...guidesCommuns,
+    ],
+    faq: [
+      { q: "Le nouveau PLU d'Amiens change-t-il mon projet ?", r: "Peut-être. Il a été adopté le 11 décembre 2025 : relisez le règlement de votre zone avant de déposer une déclaration préalable ou un permis, surtout si le projet a été préparé avec l'ancien PLU." },
+      { q: "Intervenez-vous à Amiens alors que vous êtes basé dans l'Oise ?", r: "Oui. J'accompagne les projets dans l'Oise et dans la Somme, Amiens comprise." },
+      { q: "Où obtenir un conseil gratuit sur les aides à Amiens ?", r: "Auprès de l'espace conseil France Rénov' d'Amiens, 93 rue du Hocquet, ou au 0 808 800 700." },
+    ],
+    sources: [
+      { titre: "La Gazette France : Amiens adopte un nouveau PLU (11 décembre 2025)", url: "https://www.lagazettefrance.fr/article/amiens-urbanisme-et-environnement-au-c-ur-du-nouveau-plu" },
+      { titre: "Ville d'Amiens : délibération de révision générale du PLU (PLU approuvé en 2006)", url: "https://amiens.fr/Media/services/PLU/Maj-revision-22/Deliberation-280121" },
+      { titre: "Annuaire de l'administration : espaces conseil France Rénov' de la Somme", url: "https://www.pour-les-personnes-agees.gouv.fr/annuaire-france-renov/somme-80" },
+      { titre: "DREAL Hauts-de-France : sites inscrits de Picardie (dont Amiens)", url: "https://www.hauts-de-france.developpement-durable.gouv.fr/IMG/pdf/picardie_doctrine_site_inscrit_cle6bf56a.pdf" },
+      ABF, ATLAS, FRANCE_RENOV,
+    ],
+    majLe: "2026-12-05",
+  },
+];
