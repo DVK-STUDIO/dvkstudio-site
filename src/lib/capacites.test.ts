@@ -43,7 +43,7 @@ describe("capacité Immobilier : interrupteur", () => {
     expect(mandataireActif).toBe(false);
   });
   it("la navigation ne propose que les parcours travaux hemea", () => {
-    expect(navigation.map((n) => n.href)).toEqual(["/travaux/", "/acquereurs/", "/professionnels/", "/releve-scanner-imapper/", "/blog/", "/a-propos/"]);
+    expect(navigation.map((n) => n.href)).toEqual(["/travaux/", "/acquereurs/", "/professionnels/", "/plans-visuels/", "/blog/", "/a-propos/"]);
     expect(navigation.map((n) => n.libelle)).toEqual(["Rénovation", "Avant d'acheter", "Professionnels", "Plans & visuels", "Guides & Conseils", "À propos"]);
   });
 });

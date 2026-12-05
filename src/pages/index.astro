@@ -35,7 +35,7 @@ const faq = [
   { q: "Le premier échange m'engage-t-il ?", r: "Non. Le premier échange se fait par téléphone ou en visio, au choix, et sans engagement." },
   { q: "Une enveloppe de travaux est-elle un devis ?", r: "Une estimation est un premier repère, avec ses hypothèses et ses limites. Les devis sont établis par les entreprises consultées après étude du besoin." },
   { q: "Réalisez-vous les travaux ?", r: "Les travaux sont réalisés par les entreprises retenues. Mon rôle de chef de projet travaux hemea porte sur le cadrage, le budget estimatif et la consultation d'entreprises labellisées hemea. Le périmètre de l'accompagnement est précisé pour chaque projet." },
-  { q: "Réalisez-vous des relevés et plans 2D avant travaux ?", r: "Oui. Équipé d'un scanner laser iMapper, je réalise des relevés d'état des lieux et des plans cotés 2D (DWG, DXF, PDF) pour particuliers et professionnels dans l'Oise et la Somme." },
+  { q: "Proposez-vous des plans et des vues 3D avant travaux ?", r: "Oui, en option. Je réalise un relevé numérique du logement et je vous remets un plan 2D coté, des vues 3D du projet et un budget indicatif, dans l'Oise et la Somme. Ce sont des plans indicatifs pour décider et pré-chiffrer : chaque artisan vérifie les quantités dans son devis." },
 ];
 ---
 
@@ -51,13 +51,13 @@ const faq = [
       <div class="actions">
         <BoutonRdv bouton="hero.rdv" parcours="renover">Faire le point sur mon projet</BoutonRdv>
         <a class="lien-soulige" href="#parcours">Choisir mon profil</a>
-        <a class="lien-soulige" href="/releve-scanner-imapper/">En option : plans 2D & visuels dès 300 € HT</a>
+        <a class="lien-soulige" href="/plans-visuels/">En option : plans 2D, vues 3D & budget dès 300 € HT</a>
       </div>
       <p class="hero-note">Kévin DE VLIEGER · Échange découverte par téléphone ou en visio, au choix, sans engagement.</p>
       <ul class="hero-reperes" aria-label="Votre accompagnement">
         <li><span>01 · Tiers de confiance</span><p>Kévin DE VLIEGER, chef de projet travaux hemea.</p></li>
         <li><span>02 · Deux départements</span><p>Oise (60) et Somme (80), réactivité sous 48h.</p></li>
-        <li><span>03 · Technologie & cadre</span><p>Relevé laser iMapper Racer 3 et sécurisation du cadre hemea.</p></li>
+        <li><span>03 · Technologie & cadre</span><p>Relevé numérique, plans et vues 3D, et sécurisation du cadre hemea.</p></li>
       </ul>
       {ambiance && <p class="hero-credit">Photo d’illustration.</p>}
     </div>
@@ -108,10 +108,10 @@ const faq = [
         <p>Opération lourde (80k–120k€+). Je veux sécuriser ma marge, optimiser la fiscalité/DPE et encadrer les délais par des pénalités de retard.</p>
         <span class="parcours-suite">Sécuriser mon opération <span aria-hidden="true">→</span></span>
       </a>
-      <a href="/releve-scanner-imapper/">
+      <a href="/plans-visuels/">
         <span class="numero">03 · En option : plans & visuels</span>
-        <h3>Scanner Laser & Plans cotés sous 48h</h3>
-        <p>Plans DWG/DXF/PDF dès 300 € HT. 100 % déduit des travaux en cas de contractualisation avec le réseau hemea.</p>
+        <h3>Plan 2D, vues 3D & budget sous 48h</h3>
+        <p>Pour décider et pré-chiffrer, dès 300 € HT. 100 % déduit des travaux en cas de contractualisation avec le réseau hemea.</p>
         <span class="parcours-suite">Découvrir les plans & visuels <span aria-hidden=true>→</span></span>
       </a>
       <a class="nuit" href="/professionnels/">

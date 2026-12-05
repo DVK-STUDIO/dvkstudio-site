@@ -1,0 +1,248 @@
+---
+import Base from "../layouts/Base.astro";
+import PremierEchange from "../components/PremierEchange.astro";
+import BoutonRdv from "../components/BoutonRdv.astro";
+import Processus from "../components/Processus.astro";
+import Faq from "../components/Faq.astro";
+import { site } from "../content/site";
+
+const titre = "Plans 2D, vues 3D et pré-chiffrage travaux | DVK Studio";
+const description = "En option de votre projet travaux hemea (Oise, Somme) : relevé numérique, plan 2D coté, vues 3D du projet et budget indicatif pour décider avant de consulter.";
+
+const faq = [
+  {
+    q: "À quoi servent ces plans ?",
+    r: "Ils servent à préparer le projet et à établir un pré-chiffrage : surfaces par pièce, métrés, scénarios de travaux comparés. Ce sont des plans indicatifs. Chaque artisan vérifie lui-même les quantités et engage sa responsabilité dans son devis."
+  },
+  {
+    q: "Comment se passe le relevé ?",
+    r: "Je réalise un relevé numérique du logement pendant la visite, pièce par pièce, avec un scan 3D et des photos. Le plan 2D, la maquette 3D et les surfaces en sont issus."
+  },
+  {
+    q: "Qu'est-ce que je reçois ?",
+    r: "Un plan 2D coté au format PDF, des vues 3D de l'existant et du projet, les surfaces et métrés par pièce, et un budget indicatif par scénario établi sur les repères de prix hemea."
+  },
+  {
+    q: "Ces plans peuvent-ils servir pour un permis ou une déclaration préalable ?",
+    r: "Non. Ils sont établis pour décider et pré-chiffrer un projet travaux. Pour une autorisation d'urbanisme ou un plan engageant, il faut faire appel au professionnel compétent (géomètre, architecte, dessinateur)."
+  },
+  {
+    q: "Intervenez-vous pour les professionnels ?",
+    r: "Oui : agents immobiliers, marchands de biens et courtiers m'appellent pour donner à leurs clients une vision claire d'un bien à rénover (plan, 3D, budget indicatif). Les travaux sont ensuite réalisés par des entreprises du réseau hemea."
+  },
+  {
+    q: "Quelle est votre zone d'intervention ?",
+    r: "L'Oise (60) et la Somme (80) : Beauvais, Compiègne, Chantilly, Senlis, Creil, Clermont, Amiens, Abbeville, Montdidier, etc."
+  },
+  {
+    q: "Quels sont vos tarifs ?",
+    r: "Les tarifs démarrent à 300 € HT (moins de 60 m²), puis sont dégressifs selon la surface (450 € à 580 € HT pour 60 à 120 m²). Le montant est intégralement déduit si les travaux sont réalisés avec le cadre hemea via DVK Studio."
+  }
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Plans 2D, vues 3D et pré-chiffrage travaux",
+  "provider": {
+    "@type": "Person",
+    "name": "Kévin DE VLIEGER",
+    "jobTitle": "Chef de projet travaux hemea",
+    "telephone": "+33640324752",
+    "email": "contact@dvkstudio.fr"
+  },
+  "areaServed": ["Oise", "Somme"],
+  "description": description
+};
+---
+
+<Base titre={titre} description={description} page="plans-visuels" chemin="/plans-visuels/" donneesStructurees={schema}>
+  <!-- Hero Section -->
+  <header class="conteneur page-hero" style="padding-top: 56px; padding-bottom: 48px;">
+    <p class="surtitre">En option de votre projet travaux · Oise (60) & Somme (80)</p>
+    <h1 class="titre-xl" style="margin-top: 14px; margin-bottom: 20px;">
+      Un plan, des vues 3D et un budget<br />pour décider avant vos travaux.
+    </h1>
+    <p class="chapo" style="max-width: 68ch;">
+      En complément de l'accompagnement travaux hemea, je réalise un relevé numérique de votre logement. Vous recevez un plan 2D coté, des vues 3D de l'existant et du projet, et un budget indicatif pièce par pièce, pour comparer les options avant de consulter les entreprises.
+    </p>
+    <div class="actions" style="margin-top: 28px;">
+      <BoutonRdv bouton="hero.releve" parcours="pro">Planifier un échange téléphonique</BoutonRdv>
+      <a class="lien-souligne" href="#tarifs">Consulter les tarifs</a>
+      <a class="lien-souligne" href="#livrables">Découvrir les livrables</a>
+    </div>
+  </header>
+
+  <!-- Section 1 : Le principe -->
+  <section class="section conteneur" aria-labelledby="t-principe">
+    <p class="surtitre">Le principe</p>
+    <h2 id="t-principe" class="titre-l">Voir le projet avant de le chiffrer.</h2>
+    <p class="chapo">
+      Dans une maison ancienne, il est difficile d'imaginer une cuisine ouverte ou une salle d'eau déplacée. Le relevé numérique donne une base commune pour visualiser, comparer et pré-chiffrer.
+    </p>
+    <div class="bloc" style="margin-top: 32px;">
+      <div>
+        <h3>Relevé numérique en une visite</h3>
+        <p>Scan 3D et photos pièce par pièce, pendant la visite du logement.</p>
+      </div>
+      <div>
+        <h3>Plan 2D et vues 3D</h3>
+        <p>Le plan coté de l'existant et des vues 3D du projet pour se projeter.</p>
+      </div>
+      <div>
+        <h3>Scénarios comparés</h3>
+        <p>Rafraîchir, rénover ou redistribuer : chaque option avec son budget indicatif.</p>
+      </div>
+      <div>
+        <h3>Métrés pour consulter</h3>
+        <p>Sols, murs, plafonds : une base commune pour demander des devis comparables.</p>
+      </div>
+    </div>
+    <p style="margin-top: 24px; font-size: 14px; color: var(--dvk-text-muted); max-width: 72ch;">Plans et budget indicatifs, établis pour un pré-chiffrage : les quantités sont vérifiées par chaque artisan dans son devis.</p>
+  </section>
+
+  <!-- Section 2 : Parcours Cibles -->
+  <section class="papier-2 section" aria-labelledby="t-cibles">
+    <div class="conteneur">
+      <p class="surtitre">Pour qui</p>
+      <h2 id="t-cibles" class="titre-l" style="margin-top: 14px;">Une base claire pour chaque décision.</h2>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 32px; margin-top: 36px;">
+        <div style="background: var(--dvk-surface); border: 1px solid var(--dvk-border); border-radius: var(--dvk-radius-md); padding: 32px; box-shadow: var(--dvk-shadow-card);">
+          <span class="surtitre" style="color: var(--dvk-action);">Pour les professionnels</span>
+          <h3 style="font-size: 22px; margin-top: 12px; margin-bottom: 16px;">Agents, marchands de biens & courtiers</h3>
+          <ul style="padding-left: 20px; line-height: 1.8; color: var(--dvk-text-muted); font-size: 15px;">
+            <li><strong>Agents immobiliers</strong> : un bien à rénover présenté avec son plan, sa 3D et un budget indicatif.</li>
+            <li><strong>Marchands de biens</strong> : des scénarios de travaux chiffrés avant de faire une offre.</li>
+            <li><strong>Courtiers</strong> : un montant travaux argumenté pour le dossier de financement.</li>
+          </ul>
+        </div>
+
+        <div style="background: var(--dvk-surface); border: 1px solid var(--dvk-border); border-radius: var(--dvk-radius-md); padding: 32px; box-shadow: var(--dvk-shadow-card);">
+          <span class="surtitre" style="color: var(--dvk-action);">Pour les particuliers</span>
+          <h3 style="font-size: 22px; margin-top: 12px; margin-bottom: 16px;">Particuliers & Investisseurs</h3>
+          <ul style="padding-left: 20px; line-height: 1.8; color: var(--dvk-text-muted); font-size: 15px;">
+            <li><strong>Se projeter</strong> : voir l'aménagement en 3D avant de décider.</li>
+            <li><strong>Avant d'acheter</strong> : une fourchette de travaux à intégrer à l'offre et au financement.</li>
+            <li><strong>Consulter sereinement</strong> : des entreprises qui chiffrent sur une même base.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3 : Livrables -->
+  <section class="section conteneur" id="livrables" aria-labelledby="t-livrables">
+    <p class="surtitre">Livrables</p>
+    <h2 id="t-livrables" class="titre-l">Ce que vous recevez sous 48 h à 72 h.</h2>
+    <div class="bloc" style="margin-top: 32px;">
+      <div>
+        <h3>Plan 2D coté</h3>
+        <p>Distribution des pièces, ouvertures et surfaces de chaque espace, au format PDF.</p>
+      </div>
+      <div>
+        <h3>Vues 3D de l'existant et du projet</h3>
+        <p>Pour visualiser une ouverture, une redistribution ou un nouvel aménagement.</p>
+      </div>
+      <div>
+        <h3>Surfaces et métrés</h3>
+        <p>Sols, murs, plafonds et plinthes par pièce, pour préparer la consultation.</p>
+      </div>
+      <div>
+        <h3>Budget indicatif par scénario</h3>
+        <p>Une fourchette pièce par pièce, établie sur les repères de prix hemea.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 5 : Tarifs & Formules -->
+  <section class="section conteneur" id="tarifs" aria-labelledby="t-tarifs">
+    <p class="surtitre">Tarifs clairs & sans surprise</p>
+    <h2 id="t-tarifs" class="titre-l">Une grille transparente adaptée à chaque projet.</h2>
+    <p class="chapo">
+      Déplacement inclus dans l'Oise (60) et la Somme (80). Livrables sous 48 h à 72 h.
+    </p>
+
+    <!-- Grille des surfaces -->
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; margin-top: 36px;">
+      <div style="background: var(--dvk-surface); border: 1px solid var(--dvk-border); border-radius: var(--dvk-radius-md); padding: 28px; display: flex; flex-direction: column; justify-content: space-between;">
+        <div>
+          <span style="font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; color: var(--dvk-text-muted);">Forfait Studio / T2</span>
+          <h3 style="font-size: 22px; margin-top: 8px; margin-bottom: 12px;">Moins de 60 m²</h3>
+          <p style="font-size: 30px; font-weight: 600; color: var(--dvk-action); margin-bottom: 12px;">300 € <span style="font-size: 15px; font-weight: 500; color: var(--dvk-text-muted);">HT</span></p>
+          <p style="font-size: 14px; color: var(--dvk-text-muted); line-height: 1.6;">Forfait plancher d'intervention. Idéal pour studio, T2, local commercial ou division de lots.</p>
+        </div>
+        <div style="margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--dvk-border); font-size: 13px; color: var(--dvk-text-muted);">
+          ✓ Plan 2D, vues 3D et budget indicatif
+        </div>
+      </div>
+
+      <div style="background: var(--dvk-surface); border: 2px solid var(--dvk-accent); border-radius: var(--dvk-radius-md); padding: 28px; position: relative; display: flex; flex-direction: column; justify-content: space-between; box-shadow: var(--dvk-shadow-card);">
+        <span style="position: absolute; top: -12px; right: 20px; background: var(--dvk-accent); color: #ffffff; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; padding: 4px 12px; border-radius: var(--dvk-radius-pill);">Le plus fréquent</span>
+        <div>
+          <span style="font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; color: var(--dvk-action);">Maison & Appartement</span>
+          <h3 style="font-size: 22px; margin-top: 8px; margin-bottom: 12px;">60 à 120 m²</h3>
+          <p style="font-size: 30px; font-weight: 600; color: var(--dvk-action); margin-bottom: 12px;">450 € à 580 € <span style="font-size: 15px; font-weight: 500; color: var(--dvk-text-muted);">HT</span></p>
+          <p style="font-size: 14px; color: var(--dvk-text-muted); line-height: 1.6;">Tarif dégressif (~4,70 € / m²). Parfait pour appartement familial, maison de ville ou pavillon.</p>
+        </div>
+        <div style="margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--dvk-border); font-size: 13px; color: var(--dvk-text-muted);">
+          ✓ Plan 2D, vues 3D et budget indicatif
+        </div>
+      </div>
+
+      <div style="background: var(--dvk-surface); border: 1px solid var(--dvk-border); border-radius: var(--dvk-radius-md); padding: 28px; display: flex; flex-direction: column; justify-content: space-between;">
+        <div>
+          <span style="font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; color: var(--dvk-text-muted);">Maison de caractère</span>
+          <h3 style="font-size: 22px; margin-top: 8px; margin-bottom: 12px;">120 à 200 m²</h3>
+          <p style="font-size: 30px; font-weight: 600; color: var(--dvk-action); margin-bottom: 12px;">680 € à 850 € <span style="font-size: 15px; font-weight: 500; color: var(--dvk-text-muted);">HT</span></p>
+          <p style="font-size: 14px; color: var(--dvk-text-muted); line-height: 1.6;">Tarif dégressif (~4,20 € / m²). Bâtisses anciennes, longères picardes, combles aménagés.</p>
+        </div>
+        <div style="margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--dvk-border); font-size: 13px; color: var(--dvk-text-muted);">
+          ✓ Plan 2D, vues 3D et budget indicatif
+        </div>
+      </div>
+
+      <div style="background: var(--dvk-surface); border: 1px solid var(--dvk-border); border-radius: var(--dvk-radius-md); padding: 28px; display: flex; flex-direction: column; justify-content: space-between;">
+        <div>
+          <span style="font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; color: var(--dvk-text-muted);">Grandes surfaces</span>
+          <h3 style="font-size: 22px; margin-top: 8px; margin-bottom: 12px;">Plus de 200 m²</h3>
+          <p style="font-size: 30px; font-weight: 600; color: var(--dvk-action); margin-bottom: 12px;">Sur devis</p>
+          <p style="font-size: 14px; color: var(--dvk-text-muted); line-height: 1.6;">Tarif dégressif dès 3,50 € / m². Immeubles de rapport, corps de ferme.</p>
+        </div>
+        <div style="margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--dvk-border); font-size: 13px; color: var(--dvk-text-muted);">
+          ✓ Étude personnalisée sous 24 h
+        </div>
+      </div>
+    </div>
+
+    <!-- Les 2 engagements DVK Studio -->
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; margin-top: 32px;">
+      <div style="background: var(--dvk-action-soft); border: 1px solid var(--dvk-accent); border-radius: var(--dvk-radius-md); padding: 24px;">
+        <span style="font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; color: var(--dvk-action-deep);">Avantage projet travaux</span>
+        <h4 style="font-size: 17px; margin-top: 8px; margin-bottom: 8px; color: var(--dvk-text);">Relevé 100 % déduit de vos travaux</h4>
+        <p style="font-size: 13.5px; color: var(--dvk-text); line-height: 1.6; margin: 0;">
+          Si vous confiez la réalisation de votre rénovation aux entreprises du réseau hemea via DVK Studio, le montant est intégralement déduit de votre projet.
+        </p>
+      </div>
+
+      <div style="background: var(--dvk-surface); border: 1px solid var(--dvk-border-strong); border-radius: var(--dvk-radius-md); padding: 24px;">
+        <span style="font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; color: var(--dvk-primary);">Avantage Partenaires Professionnels</span>
+        <h4 style="font-size: 17px; margin-top: 8px; margin-bottom: 8px; color: var(--dvk-text);">Partenaires : -15 % dès le 2ᵉ dossier</h4>
+        <p style="font-size: 13.5px; color: var(--dvk-text-muted); line-height: 1.6; margin: 0;">
+          Pour les agents immobiliers, marchands de biens et courtiers de l'Oise et de la Somme qui me confient régulièrement des biens.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 6 : FAQ & Contact -->
+  <section class="section conteneur" aria-labelledby="t-faq">
+    <h2 id="t-faq" class="titre-m" style="margin-bottom: 32px;">Questions fréquentes sur les plans et visuels</h2>
+    <Faq questions={faq} />
+    <div class="actions" style="margin-top: 36px;">
+      <BoutonRdv bouton="faq.releve" parcours="pro">Planifier un échange téléphonique</BoutonRdv>
+    </div>
+  </section>
+
+  <PremierEchange pro />
+</Base>

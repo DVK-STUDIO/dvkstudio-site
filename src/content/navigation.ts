@@ -4,7 +4,7 @@ export const navigation: Entree[] = [
   { libelle: "Rénovation", href: "/travaux/" },
   { libelle: "Avant d'acheter", href: "/acquereurs/" },
   { libelle: "Professionnels", href: "/professionnels/" },
-  { libelle: "Plans & visuels", href: "/releve-scanner-imapper/" },
+  { libelle: "Plans & visuels", href: "/plans-visuels/" },
   { libelle: "Guides & Conseils", href: "/blog/" },
   { libelle: "À propos", href: "/a-propos/" },
 ];

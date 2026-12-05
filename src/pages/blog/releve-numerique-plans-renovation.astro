@@ -1,0 +1,96 @@
+---
+import FicheConseil from "../../components/fiche/FicheConseil.astro";
+import Tableau from "../../components/fiche/Tableau.astro";
+import AmbassadorCallout from "../../components/AmbassadorCallout.astro";
+
+const enResume = [
+  "<strong>Le problème :</strong> dans le bâti ancien, il est difficile de se projeter et de chiffrer un projet sans plan de l'existant.",
+  "<strong>La méthode :</strong> un relevé numérique pendant la visite (scan 3D et photos), dont sont issus le plan 2D, les vues 3D et les surfaces.",
+  "<strong>Les livrables :</strong> plan 2D coté en PDF, vues 3D de l'existant et du projet, métrés par pièce et budget indicatif, sous 48 h à 72 h.",
+  "<strong>Pour qui :</strong> particuliers et investisseurs qui préparent des travaux, agents immobiliers, marchands de biens et courtiers.",
+  "<strong>La limite :</strong> des plans indicatifs, pour décider et pré-chiffrer ; chaque artisan vérifie les quantités dans son devis.",
+];
+
+const sommaire = [
+  { id: "projeter", libelle: "Pourquoi un plan avant de chiffrer" },
+  { id: "releve", libelle: "Le relevé numérique" },
+  { id: "pour-qui", libelle: "À qui s'adresse le dossier" },
+  { id: "limites", libelle: "Ce que ces plans ne remplacent pas" },
+];
+
+const faq = [
+  { q: "Qu'est-ce qui est livré ?", r: "Un plan 2D coté au format PDF, des vues 3D de l'existant et du projet, les surfaces et métrés par pièce, et un budget indicatif par scénario établi sur les repères de prix hemea. Le délai est de 48 h à 72 h." },
+  { q: "Combien de temps dure le relevé sur place ?", r: "Il se fait pendant la visite du logement, pièce par pièce. La durée dépend de la surface et du nombre de pièces." },
+  { q: "Le relevé remplace-t-il un géomètre ou un architecte ?", r: "Non. C'est un relevé intérieur destiné à préparer un projet et un pré-chiffrage. Pour un bornage, une division, un mesurage à valeur juridique ou une autorisation d'urbanisme, faites appel au professionnel habilité." },
+  { q: "Combien coûte le dossier ?", r: "Les tarifs démarrent à 300 € HT pour moins de 60 m². Le détail figure sur la page Plans & visuels." },
+];
+---
+
+<FicheConseil
+  titre="Plan et vues 3D avant travaux : bien préparer son pré-chiffrage | DVK Studio"
+  description="Relevé numérique dans l'Oise et la Somme : plan 2D, vues 3D du projet, métrés et budget indicatif pour décider et pré-chiffrer vos travaux avant de consulter les entreprises."
+  chemin="/blog/releve-numerique-plans-renovation/"
+  h1="Rénovation : un plan et des vues 3D pour décider avant de chiffrer"
+  surtitre="Méthode · Oise (60) & Somme (80)"
+  fil="Plan et vues 3D avant travaux"
+  publie="2026-10-23"
+  majLe="2026-12-05"
+  lecture={5}
+  enResume={enResume}
+  sommaire={sommaire}
+  faq={faq}
+  bouton="blog_releve_numerique"
+  appel="Un projet de rénovation dans l'Oise ou la Somme ? Échangeons par téléphone pour voir si un plan et des vues 3D vous aideraient à décider."
+  zebre={{ pose: "terrain", titre: "Voir avant de casser", texte: "Ouvrir une cuisine, déplacer une salle d'eau : c'est plus simple à décider quand on voit le projet en 3D, à la bonne échelle." }}
+>
+  <p slot="chapo">
+    Dans un projet de rénovation, on parle vite matériaux, cuisine ou cloisons à ouvrir.
+    Pourtant, avant de comparer des devis, il faut une base commune : un plan de l'existant, une image claire du projet et un ordre de grandeur du budget.
+    Voici comment un relevé numérique aide à décider et à pré-chiffrer.
+  </p>
+
+  <h2 id="projeter">Pourquoi un plan avant de chiffrer ?</h2>
+  <p>
+    Dans l'Oise et la Somme, les maisons anciennes (corps de ferme en brique, maisons amiénoises, bâtisses en pierre calcaire) ont rarement des pièces régulières.
+    Sans plan, chacun imagine le projet à sa façon : le propriétaire, l'acquéreur, la banque et les entreprises ne parlent pas tout à fait de la même chose.
+  </p>
+  <p>Un plan coté, des vues 3D et des surfaces par pièce donnent un langage commun, et une fourchette de budget réaliste dès le départ.</p>
+
+  <h2 id="releve">Comment se passe le relevé numérique ?</h2>
+  <p>Pendant la visite, je scanne le logement pièce par pièce. De ce relevé sont issus :</p>
+  <Tableau
+    legende="Ce que permet le relevé numérique"
+    entetes={["Livrable", "Ce que ça apporte"]}
+    lignes={[
+      ["Plan 2D coté", "La distribution des pièces, les ouvertures et les surfaces"],
+      ["Vues 3D", "L'existant et le projet (ouverture, redistribution) à la bonne échelle"],
+      ["Métrés par pièce", "Sols, murs, plafonds et plinthes pour préparer la consultation"],
+      ["Budget indicatif", "Une fourchette par pièce et par scénario, sur les repères de prix hemea"],
+    ]}
+  />
+
+  <h2 id="pour-qui">À qui s'adresse ce dossier ?</h2>
+  <h3>Particuliers et investisseurs</h3>
+  <p>
+    Avant d'acheter ou de lancer des travaux, le dossier permet de se projeter, de comparer plusieurs scénarios et d'intégrer une fourchette de travaux à l'offre et au financement.
+  </p>
+  <h3>Agents immobiliers, marchands de biens et courtiers</h3>
+  <p>
+    Un bien à rénover se présente mieux avec son plan, sa 3D et un budget indicatif. Le marchand de biens compare ses scénarios avant de faire une offre ;
+    le courtier dispose d'un montant travaux argumenté pour le dossier de financement.
+  </p>
+
+  <AmbassadorCallout
+    pose="reflexion"
+    title="Une même base pour tout le monde"
+    quote="Quand le propriétaire, la banque et les entreprises regardent le même plan, les échanges sont plus simples et les devis plus faciles à comparer."
+  />
+
+  <h2 id="limites">Ce que ces plans ne remplacent pas</h2>
+  <p>
+    Ce sont des plans indicatifs, établis pour décider et pré-chiffrer. Chaque artisan vérifie lui-même les quantités et engage sa responsabilité dans son devis.
+    Pour une autorisation d'urbanisme, un bornage ou un mesurage à valeur juridique, il faut faire appel au professionnel habilité.
+    En tant que chef de projet travaux hemea, je vous accompagne ensuite, si vous le souhaitez, avec des entreprises du réseau hemea.
+  </p>
+  <p>Les tarifs et livrables détaillés figurent sur la page <a href="/plans-visuels/">Plans & visuels</a>.</p>
+</FicheConseil>
