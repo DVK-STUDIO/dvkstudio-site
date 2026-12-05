@@ -28,8 +28,8 @@ describe("référencement des guides", () => {
     expect(texte).not.toMatch(/maître d'œuvre(?! ni)/);
   });
 
-  it("llms.txt ne parle plus de 3D ni de durée d'échange", () => {
-    expect(llms).not.toMatch(/\b3D\b/);
+  it("llms.txt ne donne aucune durée d'échange et ne présente plus les plans comme des relevés de précision", () => {
     expect(llms).not.toMatch(/\b(20|30)\s?min/i);
+    expect(llms).not.toMatch(/iMapper|±\s?2 mm|DWG/i);
   });
 });

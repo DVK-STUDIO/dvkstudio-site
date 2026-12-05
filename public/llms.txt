@@ -1,6 +1,6 @@
 # DVK Studio — Kévin DE VLIEGER
 
-> Chef de projet travaux hemea dans l'Oise (60) et la Somme (80). Cadrage de projets de rénovation, budget indicatif, consultation d'entreprises labellisées hemea, et en option, plans 2D et visuels d'aide à la décision (relevé laser iMapper Racer 3).
+> Chef de projet travaux hemea dans l'Oise (60) et la Somme (80). Cadrage de projets de rénovation, budget indicatif, consultation d'entreprises labellisées hemea, et en option, plans 2D, vues 3D et budget indicatif pour décider (relevé numérique).
 
 ## Identité
 - **Nom commercial :** DVK Studio (entrepreneur individuel Kévin DE VLIEGER, SIRET 892 737 156 00026)
@@ -12,8 +12,8 @@
 1. **Rénovation pour particuliers :** de la définition du besoin à la consultation d'au moins deux entreprises labellisées hemea (auditées sur 30 critères), avec le cadre hemea : pénalités de retard contractuelles et paiements sécurisés sur compte séquestre. Page : https://dvkstudio.fr/travaux/
 2. **Avant d'acheter :** anticiper les travaux et le budget d'un bien à rénover avant de s'engager. Page : https://dvkstudio.fr/acquereurs/
 3. **Investisseurs et marchands de biens :** cadrage d'opérations de rénovation lourdes (cœur de cible 80 000 € à 120 000 € et plus), calendrier contractuel et devis comparés. Page : https://dvkstudio.fr/investisseurs/
-4. **Plans 2D et visuels d'aide à la décision, en option (relevé iMapper Racer 3) :** plans cotés (DWG, DXF, PDF) livrés sous 48 h à 72 h, précision ±2 mm. Forfait dès 300 € HT (moins de 60 m²). Relevé 100 % déduit des travaux si le chantier est confié aux entreprises hemea via DVK Studio. −15 % pour les professionnels dès le 2e relevé. Page : https://dvkstudio.fr/releve-scanner-imapper/
-5. **Prescripteurs (agents immobiliers, chasseurs, courtiers, architectes, décorateurs) :** un relais travaux local pour les clients dont l'achat implique une rénovation. Page : https://dvkstudio.fr/professionnels/
+4. **Plans, vues 3D et budget indicatif, en option (relevé numérique) :** plan 2D coté (PDF), vues 3D de l'existant et du projet, métrés et budget indicatif par scénario, livrés sous 48 h à 72 h. Plans indicatifs, établis pour un pré-chiffrage : chaque artisan vérifie les quantités dans son devis. Forfait dès 300 € HT (moins de 60 m²), 100 % déduit des travaux si le chantier est confié aux entreprises hemea via DVK Studio. −15 % pour les professionnels dès le 2e dossier. Page : https://dvkstudio.fr/plans-visuels/
+5. **Prescripteurs (agents immobiliers, marchands de biens, chasseurs, courtiers, architectes, décorateurs) :** un relais travaux local pour les clients dont l'achat implique une rénovation, avec en option un dossier plan, vues 3D et budget indicatif du bien. Page : https://dvkstudio.fr/professionnels/
 
 ## Pages locales
 - Rénovation à Beauvais : https://dvkstudio.fr/renovation/beauvais/
@@ -28,7 +28,7 @@
 - Remplacement de chauffage et aides 2026 : https://dvkstudio.fr/blog/remplacement-chauffage-pompe-a-chaleur-aides-oise-somme/
 - Rénover une maison ancienne (Oise, Somme) : https://dvkstudio.fr/blog/renover-maison-ancienne-oise-somme-guide-2026/
 - Maison amiénoise : https://dvkstudio.fr/blog/renovation-maison-amienoise-somme/
-- Relevé laser iMapper : https://dvkstudio.fr/blog/releve-scanner-laser-imapper-renovation/
+- Plan et vues 3D avant travaux : https://dvkstudio.fr/blog/releve-numerique-plans-renovation/
 - Démarches d'urbanisme avant des travaux au printemps : https://dvkstudio.fr/blog/autorisation-urbanisme-travaux-printemps-oise-somme/
 - Vendre après travaux, documents et garanties : https://dvkstudio.fr/blog/vendre-maison-apres-travaux-documents-garanties/
 - Abattre une cloison, ouvrir sa cuisine (mur porteur, réseaux, copropriété) : https://dvkstudio.fr/blog/abattre-cloison-ouvrir-cuisine-mur-porteur/

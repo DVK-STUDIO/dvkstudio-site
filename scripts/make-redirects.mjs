@@ -14,6 +14,9 @@ const correspondances = {
   "merci.html": "/merci/",
   // Article fusionné le 12/11/2026 dans le guide maison ancienne (doublon de sujet).
   "blog/renovation-maison-ancienne-oise/index.html": "/blog/renover-maison-ancienne-oise-somme-guide-2026/",
+  // Offre relevé repositionnée le 05/12/2026 (relevé numérique, plans indicatifs pour pré-chiffrage).
+  "releve-scanner-imapper/index.html": "/plans-visuels/",
+  "blog/releve-scanner-laser-imapper-renovation/index.html": "/blog/releve-numerique-plans-renovation/",
 };
 mkdirSync("public", { recursive: true });
 for (const [ancien, nouveau] of Object.entries(correspondances)) {
