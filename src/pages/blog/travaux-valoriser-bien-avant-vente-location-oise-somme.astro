@@ -1,0 +1,148 @@
+---
+import FicheConseil from "../../components/fiche/FicheConseil.astro";
+import Encadre from "../../components/fiche/Encadre.astro";
+import Tableau from "../../components/fiche/Tableau.astro";
+import AmbassadorCallout from "../../components/AmbassadorCallout.astro";
+
+const enResume = [
+  "<strong>Priorité aux inquiétudes :</strong> toiture, humidité, électricité et chauffage pèsent davantage dans la décision d'un acheteur qu'une décoration refaite à neuf.",
+  "<strong>Le DPE se voit dès l'annonce :</strong> classes énergie et climat, estimation des dépenses annuelles et, pour F ou G, la mention « logement à consommation énergétique excessive ».",
+  "<strong>Maison classée E, F ou G :</strong> un audit énergétique est à fournir en plus du DPE lors de la vente.",
+  "<strong>Repères hemea :</strong> rafraîchissement de 200 à 500 € TTC/m², salle de bains de moins de 6 m² de 5 000 à 7 000 € TTC. Seuls les devis détaillés des artisans font foi.",
+  "<strong>Garder les preuves :</strong> factures, attestations d'assurance et autorisations d'urbanisme valorisent les travaux le jour de la vente.",
+];
+
+const sommaire = [
+  { id: "faut-il", libelle: "Faut-il faire des travaux avant de vendre ?" },
+  { id: "priorites", libelle: "Les travaux qui rassurent un acheteur" },
+  { id: "dpe", libelle: "DPE et audit : ce qui change la donne" },
+  { id: "budget", libelle: "Quel budget prévoir ?" },
+  { id: "louer", libelle: "Et pour un bien mis en location ?" },
+  { id: "methode", libelle: "Décider poste par poste" },
+];
+
+const faq = [
+  { q: "Faut-il refaire la cuisine avant de vendre ?", r: "Pas forcément. Une cuisine fonctionnelle et propre rassure davantage qu'une cuisine neuve au goût du vendeur. Un rafraîchissement (façades, plan de travail, peinture) suffit souvent ; une cuisine complète se justifie surtout quand l'existante est hors d'usage." },
+  { q: "Un DPE refait après des travaux est-il utile ?", r: "Oui. L'annonce de vente doit afficher la classe énergie et la classe climat du logement. Un DPE établi avant vos travaux de rénovation énergétique ne les reflète pas. Pour un DPE réalisé avant 2026 sur un logement chauffé à l'électricité, une mise à jour gratuite sans nouvelle visite est possible si l'étiquette s'améliore avec le nouveau coefficient." },
+  { q: "Quel taux de TVA s'applique aux travaux avant une vente ?", r: "Pour un logement achevé depuis plus de deux ans, les travaux d'amélioration, de transformation et d'entretien bénéficient en principe du taux de 10 %, et certains travaux de rénovation énergétique du taux de 5,5 %. Vous attestez sur le devis ou la facture que les conditions sont remplies." },
+  { q: "Vaut-il mieux baisser le prix que faire des travaux ?", r: "Cela dépend du bien et du marché local. Si les travaux sont lourds (toiture, structure, rénovation globale), beaucoup de vendeurs préfèrent présenter un bien à rénover avec une estimation claire des travaux, pour que l'acheteur se projette. C'est un point à poser avec votre agent immobilier." },
+];
+---
+
+<FicheConseil
+  titre="Vendre ou louer : les travaux qui valorisent"
+  description="Toiture, électricité, DPE, salle de bains : quels travaux engager avant de vendre ou louer un bien dans l'Oise et la Somme, et lesquels laisser à l'acheteur."
+  chemin="/blog/travaux-valoriser-bien-avant-vente-location-oise-somme/"
+  h1="Vendre ou louer un bien : quels travaux le valorisent vraiment ?"
+  surtitre="Valoriser son patrimoine · Oise (60) & Somme (80)"
+  fil="Travaux qui valorisent un bien"
+  publie="2026-12-09"
+  majLe="2026-12-09"
+  lecture={6}
+  enResume={enResume}
+  sommaire={sommaire}
+  faq={faq}
+  bouton="blog_travaux_valoriser"
+  appel="Vous préparez la vente ou la mise en location d'un bien dans l'Oise ou la Somme ? Échangeons par téléphone ou en visio pour trier les travaux utiles et estimer une enveloppe indicative."
+  zebre={{ pose: "reflexion", titre: "Rassurer avant d'embellir", texte: "Un acheteur pardonne un papier peint daté. Il hésite devant une tache d'humidité, un tableau électrique ancien ou un DPE défavorable. Commencez par ce qui l'inquiète." }}
+>
+  <p slot="chapo">
+    Avant une vente ou une mise en location, la tentation est grande de tout refaire. Pourtant, tous les travaux ne se valent pas aux yeux d'un acheteur ou d'un locataire.
+    Dans l'Oise et la Somme, où beaucoup de maisons sont anciennes, ce sont souvent l'état du bâti et la performance énergétique qui pèsent le plus.
+    Voici comment trier les travaux utiles, ce que dit la réglementation sur le DPE et quelques repères de prix pour décider sans surinvestir.
+  </p>
+
+  <h2 id="faut-il">Faut-il faire des travaux avant de vendre ?</h2>
+  <p>
+    Pas systématiquement. Un bien entretenu se vend souvent avec un simple rafraîchissement : murs propres, petites réparations faites, pièces dégagées.
+    Les gros travaux engagés juste avant la vente sont plus délicats : leur coût n'est pas toujours retrouvé dans le prix, et des finitions choisies selon vos goûts peuvent ne pas plaire.
+  </p>
+  <p>
+    La bonne question est plutôt : <strong>qu'est-ce qui risque de faire hésiter un acheteur, ou de lui servir d'argument pour négocier ?</strong>
+    Une toiture fatiguée, des traces d'humidité ou une installation électrique ancienne inquiètent plus qu'une cuisine démodée.
+  </p>
+
+  <h2 id="priorites">Quels travaux rassurent vraiment un acheteur ?</h2>
+  <p>Par ordre de priorité, les postes qui comptent le plus dans un bien ancien :</p>
+  <ol>
+    <li><strong>Le clos et le couvert :</strong> toiture, gouttières, menuiseries qui ferment bien. Un bien hors d'eau rassure d'emblée.</li>
+    <li><strong>L'humidité :</strong> traiter la cause (gouttière, terrain trop haut contre la façade, enduit ciment sur un mur ancien) plutôt que masquer une tache.</li>
+    <li><strong>L'électricité :</strong> le diagnostic électricité est obligatoire à la vente pour une installation de plus de 15 ans. Une mise en sécurité évite qu'il devienne un argument de négociation.</li>
+    <li><strong>Le chauffage et l'isolation :</strong> ils pèsent directement sur la classe du DPE affichée dans l'annonce.</li>
+    <li><strong>Les pièces d'eau et la cuisine :</strong> propres et fonctionnelles plutôt que refaites à neuf.</li>
+    <li><strong>La présentation :</strong> peinture claire, sols nettoyés ou rénovés, petites réparations terminées.</li>
+  </ol>
+
+  <AmbassadorCallout
+    pose="terrain"
+    title="Le diagnostic, avant les travaux"
+    quote="Faites réaliser les diagnostics de vente tôt. Ils montrent ce qu'un acheteur lira dans le dossier, et donc les travaux qui valent la peine d'être faits avant la mise en vente."
+  />
+
+  <h2 id="dpe">DPE et audit énergétique : qu'est-ce qui change la donne ?</h2>
+  <p>
+    Le DPE n'est plus une simple formalité : il figure dans l'annonce. Celle-ci doit indiquer la classe énergie et la classe climat, l'estimation des dépenses annuelles d'énergie pour un usage standard
+    et, pour un logement classé F ou G, la mention « logement à consommation énergétique excessive ».
+  </p>
+  <p>
+    Pour vendre une maison classée E, F ou G, il faut en plus un audit énergétique, qui propose des scénarios de travaux chiffrés. L'obligation s'étendra aux logements classés D au 1<sup>er</sup> janvier 2034.
+    Si vous avez déjà isolé ou changé de chauffage, un DPE à jour présente le bien tel qu'il est. Et depuis le 1<sup>er</sup> janvier 2026, le coefficient de l'électricité est passé de 2,3 à 1,9 :
+    un logement chauffé à l'électricité peut gagner une classe sans travaux, et un DPE antérieur peut être mis à jour gratuitement, sans nouvelle visite, si l'étiquette s'améliore.
+  </p>
+  <Encadre source="Service-public.fr, DPE (F16096, vérifiée le 1er janvier 2026), annonce de vente (F32061) et audit énergétique en cas de vente (F37110, vérifiée le 14 septembre 2026), consultées le 9 décembre 2026" lien="https://www.service-public.gouv.fr/particuliers/vosdroits/F16096">
+    <p>L'annonce de vente doit mentionner les classes énergie et climat et l'estimation des dépenses annuelles d'énergie. L'audit énergétique est obligatoire pour vendre une maison ou un immeuble en monopropriété classé E, F ou G, et le sera pour les logements classés D à partir du 1<sup>er</sup> janvier 2034.</p>
+  </Encadre>
+
+  <h2 id="budget">Quel budget prévoir pour ces travaux ?</h2>
+  <p>Les repères ci-dessous sont publiés par hemea. Ils servent à dégrossir une enveloppe ; le prix réel dépend de l'état du bien, des matériaux et de l'accès au chantier.</p>
+  <Tableau
+    legende="Repères de prix indicatifs pour préparer une vente ou une location"
+    entetes={["Poste", "Repère hemea", "Ce que l'acheteur y voit"]}
+    lignes={[
+      ["Rafraîchissement (peintures, sols, petites reprises)", "200 à 500 € TTC/m²", "Un bien entretenu, prêt à habiter"],
+      ["Électricité : rénovation partielle avec mise en sécurité", "80 à 120 € HT/m²", "Un diagnostic sans mauvaise surprise"],
+      ["Cuisine : rafraîchissement", "150 à 300 € TTC/m²", "Une pièce propre et fonctionnelle"],
+      ["Cuisine : rénovation partielle", "500 à 700 € TTC/m²", "Une cuisine remise à niveau"],
+      ["Salle de bains de moins de 6 m²", "5 000 à 7 000 € TTC", "Une pièce d'eau saine, sans travaux immédiats"],
+      ["Salle de bains de 6 à 9 m²", "6 000 à 10 000 € TTC", "Idem, pour une pièce plus grande"],
+    ]}
+    note="Repères publiés par hemea pour la rénovation d'une maison (<a href='https://www.hemea.com/fr/renovation/maison/prix' target='_blank' rel='noopener noreferrer'>hemea.com</a>), consultés le 9 décembre 2026. Fourchettes indicatives, hors aides : seuls les devis détaillés des artisans, établis après visite, font foi."
+  />
+  <p>
+    Côté fiscalité, les travaux dans un logement achevé depuis plus de deux ans bénéficient en principe d'une TVA à 10 %, et certains travaux de rénovation énergétique (isolation, certains équipements de chauffage renouvelable) d'une TVA à 5,5 %.
+    L'installation d'une chaudière aux énergies fossiles relève du taux normal depuis le 1<sup>er</sup> mars 2025.
+  </p>
+  <Encadre source="Service-public.fr (Entreprendre), taux de TVA pour les travaux de rénovation d'un logement (F23568, vérifiée le 21 février 2026), consultée le 9 décembre 2026" lien="https://entreprendre.service-public.gouv.fr/vosdroits/F23568">
+    <p>Le client atteste sur le devis ou la facture que les conditions du taux réduit sont remplies, et conserve ce document. Une erreur de taux qui lui est imputable peut l'obliger à payer le complément.</p>
+  </Encadre>
+
+  <h2 id="louer">Et pour un bien mis en location ?</h2>
+  <p>
+    Pour un bailleur, la classe énergétique est un critère de décence : les logements classés G ne peuvent plus être proposés à la location depuis le 1<sup>er</sup> janvier 2025,
+    et le calendrier en vigueur prévoit la même règle pour les F au 1<sup>er</sup> janvier 2028 et pour les E en 2034.
+    Un projet de loi sur le logement, en discussion au Parlement, modifie ces obligations : tant qu'il n'est pas définitivement adopté et publié, ce calendrier s'applique.
+    Le détail et les travaux prioritaires figurent dans <a href="/blog/dpe-2027-passoires-thermiques-oise-somme/">mon guide sur les passoires thermiques</a>.
+  </p>
+  <p>
+    Pour une mise en location, les travaux utiles sont donc d'abord ceux qui améliorent l'étiquette (isolation des combles, ventilation, chauffage), puis ceux qui limitent l'entretien : pièces d'eau saines, revêtements résistants.
+  </p>
+
+  <AmbassadorCallout
+    pose="conseil"
+    title="Une facture vaut mieux qu'une promesse"
+    quote="Le jour de la vente, des travaux sans facture ni attestation d'assurance pèsent peu. Classez tout au fur et à mesure : c'est ce qui permet à l'acheteur de croire à vos travaux."
+  />
+
+  <h2 id="methode">Comment décider poste par poste ?</h2>
+  <ol>
+    <li><strong>Faire le point sur le bien :</strong> diagnostics de vente, visite des points sensibles (toiture, humidité, réseaux).</li>
+    <li><strong>Classer les travaux :</strong> ceux qui lèvent une inquiétude, ceux qui améliorent le DPE, ceux qui relèvent du goût de chacun.</li>
+    <li><strong>Estimer une enveloppe indicative</strong> à partir de repères de prix, puis la confronter au prix de vente visé avec votre agent immobilier.</li>
+    <li><strong>Consulter des entreprises</strong> pour les postes retenus, avec des devis détaillés et comparables.</li>
+    <li><strong>Documenter :</strong> factures, attestations d'assurance, autorisations d'urbanisme si les travaux modifient l'aspect extérieur (voir <a href="/blog/vendre-maison-apres-travaux-documents-garanties/">les documents qui valorisent vos travaux</a>).</li>
+  </ol>
+  <p>
+    Mon rôle, en tant que chef de projet travaux hemea, est de vous aider à faire ce tri, à estimer une enveloppe et à consulter des entreprises auditées par hemea.
+    Les travaux sont réalisés par les entreprises que vous retenez, et les paiements sont débloqués étape par étape depuis un compte séquestre hemea.
+  </p>
+</FicheConseil>

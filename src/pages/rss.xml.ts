@@ -9,6 +9,12 @@ export const GET: APIRoute = async () => {
     <link>https://dvkstudio.fr/blog/</link>
     <language>fr</language>
     <item>
+      <title>Vendre ou louer un bien : quels travaux le valorisent vraiment ?</title>
+      <link>https://dvkstudio.fr/blog/travaux-valoriser-bien-avant-vente-location-oise-somme/</link>
+      <description>Toiture, électricité, DPE, salle de bains : quels travaux engager avant de vendre ou louer un bien dans l'Oise et la Somme, et lesquels laisser à l'acheteur.</description>
+      <pubDate>Wed, 09 Dec 2026 08:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Des travaux au printemps ? Les démarches d'urbanisme à lancer dès cet hiver</title>
       <link>https://dvkstudio.fr/blog/autorisation-urbanisme-travaux-printemps-oise-somme/</link>
       <description>Déclaration préalable ou permis de construire, délais d'instruction, affichage et recours : le calendrier pour lancer vos travaux au printemps dans l'Oise et la Somme.</description>

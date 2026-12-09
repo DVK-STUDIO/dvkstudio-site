@@ -1,5 +1,5 @@
 // Pages locales (Beauvais, Compiègne, Creil, Amiens). Chaque fait local est relié à sa source officielle,
-// vérifiée le 5 décembre 2026. À revérifier dans la routine hebdomadaire des articles.
+// vérifiée le 5 décembre 2026 (Beauvais : PLUi-HM revérifié le 9 décembre 2026). À revérifier dans la routine hebdomadaire des articles.
 export interface Source { titre: string; url: string; }
 export interface Ville {
   slug: string;
@@ -41,10 +41,10 @@ export const villes: Ville[] = [
     h1: "Préparer une rénovation à Beauvais.",
     chapo: "Achat d'une maison à rénover, rénovation énergétique ou réagencement : à Beauvais comme dans le reste du Beauvaisis, un projet bien préparé commence par les règles du terrain et un budget dont les hypothèses sont claires.",
     urbanisme: {
-      titre: "Le document d'urbanisme passe à l'échelle de l'agglomération",
+      titre: "Un PLUi-HM à l'échelle de l'agglomération depuis décembre 2025",
       paragraphes: [
-        "Depuis le 1er juillet 2021, l'Agglomération du Beauvaisis porte la compétence du plan local d'urbanisme. Elle prépare un PLUi valant programme local de l'habitat et plan de mobilité (PLUi-HM), dont le projet a été arrêté le 12 décembre 2024.",
-        "Avant de déposer une déclaration préalable ou un permis, vérifiez quel règlement s'applique à votre parcelle à la date du dépôt : le site dédié de l'agglomération et le Géoportail de l'urbanisme publient les documents en vigueur.",
+        "Le conseil communautaire de l'Agglomération du Beauvaisis a approuvé le 11 décembre 2025 son plan local d'urbanisme intercommunal valant programme local de l'habitat et plan de mobilité (PLUi-HM), qui couvre ses 53 communes.",
+        "Le document évolue déjà : deux premières modifications ont été engagées en 2026. La modification n° 2 (notamment une règle de hauteur dans certaines zones de Beauvais et la liste des emplacements réservés) fait l'objet d'une participation du public par voie électronique du 14 décembre 2026 au 18 janvier 2027. Avant de déposer une déclaration préalable ou un permis, vérifiez le règlement applicable à votre parcelle sur le site du PLUi-HM ou sur le Géoportail de l'urbanisme.",
       ],
     },
     patrimoine: {
@@ -65,15 +65,16 @@ export const villes: Ville[] = [
     ],
     faq: [
       { q: "Intervenez-vous à Beauvais et dans les communes du Beauvaisis ?", r: "Oui. Je suis basé à Gannes, dans l'Oise, et j'accompagne les projets à Beauvais comme dans le reste de l'Oise et de la Somme." },
-      { q: "Quel règlement d'urbanisme s'applique à mon projet à Beauvais ?", r: "Celui en vigueur à la date de votre dépôt. L'Agglomération du Beauvaisis prépare un PLUi-HM : vérifiez le document applicable sur son site dédié ou sur le Géoportail de l'urbanisme." },
+      { q: "Quel règlement d'urbanisme s'applique à mon projet à Beauvais ?", r: "Le PLUi-HM de l'Agglomération du Beauvaisis, approuvé le 11 décembre 2025, dans sa version en vigueur à la date de votre dépôt. Des modifications sont en cours : vérifiez le règlement de votre zone sur le site du PLUi-HM ou sur le Géoportail de l'urbanisme." },
       { q: "Faut-il passer par France Rénov' en plus de vous ?", r: "C'est conseillé si vous visez des aides à la rénovation énergétique. Le conseil France Rénov' est public et gratuit ; mon accompagnement porte sur le cadrage, le budget et la consultation d'entreprises." },
     ],
     sources: [
-      { titre: "Agglomération du Beauvaisis : PADD du PLUi-HM (compétence PLU depuis le 1er juillet 2021)", url: "https://plui.beauvaisis.fr/wp-content/uploads/2023/10/PADD_PLUI_CAB_octobre-2023.pdf" },
-      { titre: "Agglomération du Beauvaisis : arrêté d'enquête publique (projet arrêté le 12 décembre 2024)", url: "https://plui.beauvaisis.fr/wp-content/uploads/2025/05/Arrete-douverture-denquete-publique-vise-Prefecture.pdf" },
+      { titre: "Agglomération du Beauvaisis : approbation du PLUi-HM le 11 décembre 2025 (vérifié le 9 décembre 2026)", url: "https://plui.beauvaisis.fr/approbation-a-lunanimite-du-plui-hm-du-beauvaisis/" },
+      { titre: "Géoportail de l'urbanisme : délibération d'approbation du PLUi-HM (11 décembre 2025)", url: "https://data.geopf.fr/annexes/gpu/documents/DU_200067999/0b766da00c0320a95a5cb88b8c946481/200067999_procedure_20251211.pdf" },
+      { titre: "Agglomération du Beauvaisis : engagement des modifications n° 1 et 2 du PLUi-HM (vérifié le 9 décembre 2026)", url: "https://plui.beauvaisis.fr/engagement-des-modifications-1-et-2-du-plui-hm/" },
       ADIL60, ABF, ATLAS, GPU, FRANCE_RENOV,
     ],
-    majLe: "2026-12-05",
+    majLe: "2026-12-09",
   },
   {
     slug: "compiegne",
