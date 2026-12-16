@@ -7,6 +7,7 @@ import AmbassadorCallout from "../../components/AmbassadorCallout.astro";
 const enResume = [
   "<strong>Pour qui :</strong> logements classés E, F ou G, occupés en résidence principale ; tous niveaux de revenus.",
   "<strong>Condition clé :</strong> gagner au moins 2 classes au DPE, avec un audit énergétique et un Accompagnateur Rénov' agréé.",
+  "<strong>Depuis le 1er septembre 2026 :</strong> en maison individuelle, l'aide est refusée si un chauffage au gaz est conservé après les travaux.",
   "<strong>Taux 2026 :</strong> 80 % (revenus très modestes), 60 % (modestes), 45 % (intermédiaires), 10 % (supérieurs).",
   "<strong>Plafonds de travaux :</strong> 30 000 € HT pour 2 classes gagnées, 40 000 € HT pour 3 classes ou plus, soit 32 000 € d'aide au maximum.",
   "<strong>Reste à charge :</strong> finançable par un éco-prêt à taux zéro jusqu'à 50 000 €.",
@@ -21,9 +22,9 @@ const sommaire = [
 ];
 
 const faq = [
-  { q: "Ma maison est classée D : suis-je éligible à la rénovation d'ampleur ?", r: "Non. En 2026, MaPrimeRénov' rénovation d'ampleur est réservée aux logements classés E, F ou G avant travaux. Pour un logement classé D, regardez l'aide par geste (selon vos revenus), la prime CEE et l'éco-prêt à taux zéro." },
+  { q: "Ma maison est classée D : suis-je éligible à la rénovation d'ampleur ?", r: "Non. En 2026, MaPrimeRénov' rénovation d'ampleur est réservée aux logements classés E, F ou G avant travaux. Pour un logement classé D, regardez l'aide par geste (selon vos revenus, et limitée surtout au changement de chauffage depuis le 1er septembre 2026), la prime CEE et l'éco-prêt à taux zéro." },
   { q: "Les revenus supérieurs ont-ils droit à MaPrimeRénov' rénovation d'ampleur ?", r: "Oui, avec un taux de 10 % des dépenses éligibles. C'est le seul parcours MaPrimeRénov' ouvert aux revenus supérieurs." },
-  { q: "Peut-on installer une chaudière au gaz dans ce parcours ?", r: "Non. Une rénovation d'ampleur aidée ne peut pas comporter l'installation d'une chaudière fonctionnant aux énergies fossiles." },
+  { q: "Peut-on garder sa chaudière au gaz dans ce parcours ?", r: "Pas en maison individuelle. Depuis le 1er septembre 2026, l'aide ne peut plus être accordée si un chauffage au gaz est conservé après les travaux. L'installation d'une chaudière aux énergies fossiles ou d'une pompe à chaleur hybride avec appoint au gaz ou au fioul n'est pas financée non plus." },
   { q: "Qui est l'Accompagnateur Rénov' ?", r: "Un professionnel agréé, obligatoire dans ce parcours, qui réalise ou s'appuie sur l'audit énergétique, aide à monter le dossier et suit le projet. Son intervention est en partie financée par l'Anah." },
   { q: "Faut-il attendre l'accord avant de signer les devis ?", r: "Le dossier doit être déposé avant le début des travaux. Votre Accompagnateur Rénov' vous indique à quel moment signer pour ne pas perdre l'aide." },
 ];
@@ -37,7 +38,7 @@ const faq = [
   surtitre="Financement & aides · Oise (60) & Somme (80)"
   fil="MaPrimeRénov' rénovation d'ampleur"
   publie="2026-10-12"
-  majLe="2026-11-12"
+  majLe="2026-12-16"
   lecture={7}
   enResume={enResume}
   sommaire={sommaire}
@@ -48,7 +49,7 @@ const faq = [
 >
   <p slot="chapo">
     MaPrimeRénov' rénovation d'ampleur finance les projets qui transforment vraiment un logement énergivore : isolation, ventilation et chauffage pensés ensemble.
-    Les règles ont nettement changé depuis 2025 : plafonds abaissés, logements éligibles recentrés sur les classes E, F et G.
+    Les règles ont nettement changé depuis 2025 : plafonds abaissés, logements éligibles recentrés sur les classes E, F et G et, depuis le 1er septembre 2026, fin de l'aide quand une maison garde son chauffage au gaz.
     Voici les conditions et les montants en vigueur en 2026, et la façon de préparer votre dossier.
   </p>
 
@@ -57,10 +58,15 @@ const faq = [
     <li><strong>Le logement :</strong> classé E, F ou G avant travaux, construit depuis plus de 15 ans et occupé en résidence principale.</li>
     <li><strong>Le gain :</strong> au moins 2 classes au DPE après travaux (par exemple de F à D).</li>
     <li><strong>Les travaux :</strong> un bouquet incluant au moins deux postes d'isolation (toiture, murs, plancher bas ou menuiseries), sans installation de chaudière aux énergies fossiles.</li>
+    <li><strong>Le chauffage :</strong> en maison individuelle, pas de chauffage au gaz conservé après les travaux (règle en vigueur depuis le 1<sup>er</sup> septembre 2026).</li>
     <li><strong>L'accompagnement :</strong> un audit énergétique et un Accompagnateur Rénov' agréé, après un premier rendez-vous avec un conseiller France Rénov'.</li>
   </ul>
   <Encadre source="economie.gouv.fr, aides à la rénovation énergétique" lien="https://www.economie.gouv.fr/particuliers/faire-des-economies-denergie/renovation-energetique-les-aides-auxquelles-vous-pouvez-pretendre">
     <p>Depuis la réouverture du guichet en 2026, la rénovation d'ampleur ne concerne plus que les logements classés E, F ou G avant travaux, occupés à titre de résidence principale.</p>
+  </Encadre>
+
+  <Encadre titre="Nouveau depuis le 1er septembre 2026" source="Service-Public.fr, MaPrimeRénov' (F35083, vérifiée le 1er septembre 2026) et actualité sur les travaux exclus (A18332, mise à jour le 27 août 2026), consultées le 16 décembre 2026" lien="https://www.service-public.gouv.fr/particuliers/vosdroits/F35083">
+    <p>Dans les maisons individuelles, MaPrimeRénov' rénovation d'ampleur ne peut plus être accordée si un chauffage au gaz est conservé après les travaux. Les pompes à chaleur avec un appoint fossile (hybrides gaz ou fioul) ne sont plus finançables. Si votre maison est chauffée au gaz, le remplacement du chauffage doit donc entrer dans l'enveloppe dès le départ.</p>
   </Encadre>
 
   <h2 id="montants">Quels taux et quels plafonds en 2026 ?</h2>
@@ -74,7 +80,7 @@ const faq = [
       ["Intermédiaires (violet)", "45 %", "13 500 €", "18 000 €"],
       ["Supérieurs (rose)", "10 %", "3 000 €", "4 000 €"],
     ]}
-    note="Le palier à 70 000 € HT et le bonus « sortie de passoire » ont été supprimés. Conditions au 12 novembre 2026, à vérifier sur france-renov.gouv.fr."
+    note="Le palier à 70 000 € HT et le bonus « sortie de passoire » ont été supprimés. Conditions au 16 décembre 2026, à vérifier sur france-renov.gouv.fr."
   />
 
   <AmbassadorCallout

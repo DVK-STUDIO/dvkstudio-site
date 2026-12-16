@@ -1,0 +1,159 @@
+---
+import FicheConseil from "../../components/fiche/FicheConseil.astro";
+import Encadre from "../../components/fiche/Encadre.astro";
+import Tableau from "../../components/fiche/Tableau.astro";
+import AmbassadorCallout from "../../components/AmbassadorCallout.astro";
+
+const enResume = [
+  "<strong>Le seuil à connaître :</strong> 1,80 m de hauteur sous plafond. En dessous, la surface ne compte pas comme surface de plancher.",
+  "<strong>Autorisation :</strong> déclaration préalable dès que vous créez plus de 5 m² de surface de plancher, et pour toute fenêtre de toit, quelle que soit la surface.",
+  "<strong>Charpente :</strong> une charpente traditionnelle laisse souvent un volume libre ; des fermettes demandent une transformation de structure.",
+  "<strong>Repères hemea :</strong> 500 à 900 € TTC/m² pour un aménagement léger, 900 à 1 500 € TTC/m² avec une salle de bains. Seuls les devis détaillés des artisans font foi.",
+  "<strong>Aides :</strong> depuis le 1er septembre 2026, isoler seulement les rampants n'ouvre plus droit à MaPrimeRénov' par geste.",
+];
+
+const sommaire = [
+  { id: "amenageables", libelle: "Vos combles sont-ils aménageables ?" },
+  { id: "autorisation", libelle: "Quelle autorisation demander ?" },
+  { id: "budget", libelle: "Quel budget prévoir ?" },
+  { id: "isoler", libelle: "Isoler : confort et aides" },
+  { id: "valeur", libelle: "Et pour la valeur du bien ?" },
+  { id: "ordre", libelle: "Dans quel ordre avancer ?" },
+];
+
+const faq = [
+  { q: "Faut-il une autorisation si je ne touche pas à la toiture ?", r: "Cela dépend de l'état des combles. S'ils offrent déjà une surface de plancher (plus de 1,80 m sous plafond, plancher porteur, charpente qui n'encombre pas l'espace), il n'y a en principe pas d'autorisation à demander. Si vous créez plus de 5 m² de surface de plancher, une déclaration préalable est nécessaire." },
+  { q: "Une fenêtre de toit demande-t-elle une déclaration préalable ?", r: "Oui. Elle modifie l'aspect extérieur du bâtiment : la déclaration préalable est requise, même si la surface aménagée est petite." },
+  { q: "Peut-on aménager des combles avec une charpente à fermettes ?", r: "C'est possible, mais la charpente doit être transformée pour dégager le volume, après étude par un professionnel de la structure. hemea situe ce poste entre 10 000 et 60 000 €, en plus de l'aménagement lui-même." },
+  { q: "Quel taux de TVA s'applique ?", r: "Dans un logement achevé depuis plus de deux ans, le taux de 10 % s'applique en principe aux travaux d'amélioration et de transformation, et 5,5 % à la rénovation énergétique. Attention : les taux réduits ne s'appliquent pas si les travaux augmentent la surface de plancher existante de plus de 10 %. Faites vérifier ce point avant de signer le devis." },
+];
+---
+
+<FicheConseil
+  titre="Aménager ses combles : prix et démarches"
+  description="Hauteur, charpente, déclaration préalable, TVA et prix au m² : les vérifications avant d'aménager les combles d'une maison de l'Oise ou de la Somme."
+  chemin="/blog/amenager-combles-maison-oise-somme/"
+  h1="Aménager ses combles : quelles autorisations et quel budget ?"
+  surtitre="Valoriser son patrimoine · Oise (60) & Somme (80)"
+  fil="Aménager ses combles"
+  publie="2026-12-16"
+  majLe="2026-12-16"
+  lecture={6}
+  enResume={enResume}
+  sommaire={sommaire}
+  faq={faq}
+  bouton="blog_amenager_combles"
+  appel="Vous pensez à aménager un grenier dans l'Oise ou la Somme ? Échangeons par téléphone ou en visio sur le volume disponible, les démarches et une enveloppe indicative."
+  zebre={{ pose: "terrain", titre: "Un mètre avant un catalogue", texte: "Avant de choisir un parquet, montez avec un mètre. La hauteur sous le faîtage, la largeur où l'on tient debout et la section des solives disent déjà si le projet tient la route." }}
+>
+  <p slot="chapo">
+    Une chambre de plus, un bureau au calme, une suite sous les toits : aménager les combles permet de gagner de la place sans toucher au jardin.
+    Dans les maisons de l'Oise et de la Somme, le volume est souvent là, mais la charpente, le plancher et l'isolation décident de la suite.
+    Voici comment savoir si vos combles s'y prêtent, quelle autorisation demander et quels repères de prix garder en tête.
+  </p>
+
+  <h2 id="amenageables">Vos combles sont-ils aménageables ?</h2>
+  <p>Trois points se vérifient sur place, avant toute idée d'aménagement :</p>
+  <ul>
+    <li><strong>La hauteur :</strong> comptez la surface où vous disposez de plus de 1,80 m. C'est le seuil utilisé pour la surface de plancher. hemea conseille aussi une pente de toit d'au moins 30°.</li>
+    <li><strong>Le plancher :</strong> un plancher de grenier est rarement conçu pour porter une chambre ou une salle de bains. Sa résistance doit être vérifiée, et il faut parfois le renforcer.</li>
+    <li><strong>La charpente :</strong> dans une maison ancienne, une charpente traditionnelle laisse souvent un volume libre au centre. Dans un pavillon plus récent, des fermettes (petits bois assemblés en W) occupent tout l'espace.</li>
+  </ul>
+  <p>
+    Regardez aussi l'état de la couverture : il serait dommage d'habiller des rampants sous une toiture à reprendre. Les indices à repérer figurent dans
+    <a href="/blog/premiere-visite-maison-ancienne-oise-somme/">mon guide sur la visite d'une maison ancienne</a>.
+  </p>
+
+  <AmbassadorCallout
+    pose="reflexion"
+    title="On ne coupe pas un bois pour voir"
+    quote="Un entrait qui gêne le passage tient peut-être les murs de la maison. Avant de déplacer la moindre pièce de charpente, un professionnel de la structure donne son avis."
+  />
+
+  <h2 id="autorisation">Quelle autorisation demander ?</h2>
+  <p>Tout dépend de ce qui existe déjà et de ce que vous changez vu de l'extérieur :</p>
+  <Tableau
+    legende="Combles : la démarche selon votre projet"
+    entetes={["Votre situation", "Démarche"]}
+    lignes={[
+      ["Combles offrant déjà une surface de plancher, sans changement extérieur", "Pas d'autorisation, sauf dans le périmètre d'un plan de sauvegarde et de mise en valeur"],
+      ["Création de plus de 5 m² de surface de plancher", "Déclaration préalable"],
+      ["Pose d'une fenêtre de toit ou autre modification de l'aspect extérieur", "Déclaration préalable, quelle que soit la surface"],
+    ]}
+    note="Une surélévation ou un projet plus important peut relever du permis de construire : faites confirmer la démarche par le service urbanisme de votre mairie."
+  />
+  <Encadre source="Service-Public.fr, aménagement des combles (F36775, vérifiée le 5 décembre 2025), consultée le 16 décembre 2026" lien="https://www.service-public.gouv.fr/particuliers/vosdroits/F36775">
+    <p>Des combles ont déjà une surface de plancher si la hauteur sous plafond dépasse 1,80 m, si le plancher supporte une activité humaine et si la charpente n'encombre pas l'espace. Dans les autres cas, une déclaration préalable est à déposer pour toute création de plus de 5 m².</p>
+  </Encadre>
+  <p>
+    Près d'un monument historique, une fenêtre de toit visible peut demander l'accord de l'architecte des Bâtiments de France.
+    Les délais d'instruction et un calendrier type sont détaillés dans <a href="/blog/autorisation-urbanisme-travaux-printemps-oise-somme/">mon guide sur les démarches d'urbanisme</a>.
+    Le projet peut aussi avoir une incidence sur vos impôts fonciers.
+  </p>
+
+  <h2 id="budget">Quel budget prévoir ?</h2>
+  <p>Les repères ci-dessous sont publiés par hemea. L'écart est large, car l'accès, la structure et la présence d'une pièce d'eau changent tout.</p>
+  <Tableau
+    legende="Repères de prix indicatifs pour aménager des combles"
+    entetes={["Poste", "Repère hemea"]}
+    lignes={[
+      ["Aménagement léger", "500 à 900 € TTC/m²"],
+      ["Aménagement complet, avec salle de bains", "900 à 1 500 € TTC/m²"],
+      ["Transformation d'une charpente à fermettes", "10 000 à 60 000 €"],
+      ["Fenêtre de toit, pose comprise", "500 à 2 000 €"],
+      ["Lucarne", "2 000 à 6 000 €"],
+      ["Isolation de la toiture par l'intérieur, pose comprise", "20 à 80 €/m²"],
+    ]}
+    note="Repères publiés par hemea (<a href='https://www.hemea.com/fr/renovation/maison/amenagement-combles' target='_blank' rel='noopener noreferrer'>aménagement de combles</a> et <a href='https://www.hemea.com/fr/renovation/energetique/isolation-thermique/combles-toiture' target='_blank' rel='noopener noreferrer'>isolation de toiture</a>), consultés le 16 décembre 2026. Fourchettes indicatives, hors aides : seuls les devis détaillés des artisans, établis après visite, font foi."
+  />
+  <p>
+    À titre d'ordre de grandeur, 30 m² représentent donc de 15 000 à 45 000 € TTC, hors transformation de charpente.
+    Pensez aux postes qu'on oublie : l'escalier et la place qu'il prend à l'étage du dessous, le chauffage, l'électricité, la ventilation, l'évacuation d'une salle d'eau.
+  </p>
+  <Encadre titre="TVA : attention au seuil de 10 %" source="impots.gouv.fr, taux de TVA pour les travaux dans les logements (page modifiée le 14 octobre 2026), consultée le 16 décembre 2026" lien="https://www.impots.gouv.fr/professionnel/questions/quel-taux-de-tva-appliquer-pour-les-travaux-realises-dans-les-logements">
+    <p>Les taux réduits de 10 % et 5,5 % concernent les logements achevés depuis plus de deux ans. Ils ne s'appliquent pas aux travaux qui augmentent la surface de plancher des locaux existants de plus de 10 %, ni à une surélévation. Dans une maison de 100 m², créer 20 m² sous les toits dépasse ce seuil : comparez les devis à taux de TVA égal.</p>
+  </Encadre>
+
+  <h2 id="isoler">Comment isoler, et avec quelles aides ?</h2>
+  <p>
+    Sous les toits, l'isolation fait le confort en hiver comme en été. Dans un bâti ancien, elle doit aussi laisser la charpente sécher : la continuité de la membrane et la ventilation de la pièce comptent autant que l'épaisseur de l'isolant.
+    Chaque centimètre ajouté réduit un peu la hauteur : intégrez l'isolation au calcul des 1,80 m dès le départ.
+  </p>
+  <Encadre source="Service-Public.fr, MaPrimeRénov' : travaux exclus (A18332, mise à jour le 27 août 2026) et conditions de l'aide (F35083), consultées le 16 décembre 2026" lien="https://www.service-public.gouv.fr/particuliers/actualites/A18332">
+    <p>Depuis le 1<sup>er</sup> septembre 2026, l'isolation des rampants et plafonds de combles n'est plus aidée par MaPrimeRénov' par geste. Elle reste finançable dans une rénovation d'ampleur, qui suppose un logement classé E, F ou G et un gain d'au moins deux classes.</p>
+  </Encadre>
+  <p>
+    Les conditions sont expliquées dans <a href="/blog/maprimerenov-renovation-ampleur-oise-somme/">mon guide sur la rénovation d'ampleur</a>.
+    Un conseiller France Rénov', public et gratuit, vous indiquera les autres aides possibles pour votre situation.
+  </p>
+
+  <h2 id="valeur">Les combles aménagés valorisent-ils le bien ?</h2>
+  <p>
+    Une pièce de plus peut élargir le cercle des acheteurs, surtout si elle est lumineuse, bien isolée et desservie par un vrai escalier. Il n'existe pas de plus-value automatique : le résultat dépend du marché local et de la qualité des travaux.
+    Votre agent immobilier est le mieux placé pour estimer l'effet sur le prix.
+  </p>
+  <p>
+    Ce qui compte le jour de la vente, c'est de pouvoir montrer que l'aménagement a été déclaré, facturé et assuré : voir <a href="/blog/vendre-maison-apres-travaux-documents-garanties/">les documents qui valorisent vos travaux</a>.
+    Pour un agent immobilier ou un marchand de biens, un grenier aménageable est un argument à condition de l'accompagner d'une surface vérifiée et d'une enveloppe indicative.
+  </p>
+
+  <AmbassadorCallout
+    pose="conseil"
+    title="« Combles aménageables », ça se vérifie"
+    quote="Dans une annonce, ces deux mots font rêver. Demandez la hauteur, le type de charpente et l'état du plancher : trois réponses qui valent mieux qu'une promesse."
+  />
+
+  <h2 id="ordre">Dans quel ordre avancer ?</h2>
+  <ol>
+    <li><strong>Mesurer</strong> la surface à plus de 1,80 m, isolation comprise.</li>
+    <li><strong>Faire vérifier</strong> le plancher, la charpente et la couverture.</li>
+    <li><strong>Dessiner</strong> l'aménagement : position de l'escalier, des fenêtres de toit et des arrivées d'eau.</li>
+    <li><strong>Déposer</strong> la déclaration préalable si elle est nécessaire.</li>
+    <li><strong>Comparer</strong> des devis détaillés, avec le même périmètre et le taux de TVA applicable.</li>
+    <li><strong>Réaliser</strong> dans l'ordre : structure et toiture, escalier, réseaux, isolation, cloisons, finitions.</li>
+  </ol>
+  <p>
+    Chef de projet travaux hemea, je vous aide à cadrer le projet, à estimer une enveloppe et à consulter des entreprises auditées par hemea. <a href="/plans-visuels/">Un plan 2D et des vues 3D</a>, en option, aident à se projeter :
+    ce sont des plans et budgets indicatifs, établis pour un pré-chiffrage. Les travaux sont réalisés par les entreprises que vous retenez, et les paiements sont débloqués étape par étape depuis un compte séquestre hemea.
+  </p>
+</FicheConseil>
