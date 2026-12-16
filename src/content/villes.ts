@@ -1,5 +1,5 @@
-// Pages locales (Beauvais, Compiègne, Creil, Amiens). Chaque fait local est relié à sa source officielle,
-// vérifiée le 5 décembre 2026 (Beauvais : PLUi-HM revérifié le 9 décembre 2026). À revérifier dans la routine hebdomadaire des articles.
+// Pages locales (Beauvais, Compiègne, Creil, Amiens, Clermont). Chaque fait local est relié à sa source officielle,
+// vérifiée le 5 décembre 2026 (Beauvais : PLUi-HM revérifié le 9 décembre 2026 ; Clermont : vérifié le 16 décembre 2026). À revérifier dans la routine hebdomadaire des articles.
 export interface Source { titre: string; url: string; }
 export interface Ville {
   slug: string;
@@ -214,5 +214,56 @@ export const villes: Ville[] = [
       ABF, ATLAS, FRANCE_RENOV,
     ],
     majLe: "2026-12-05",
+  },
+  {
+    slug: "clermont",
+    nom: "Clermont",
+    departement: "Oise (60)",
+    interco: "Pays du Clermontois",
+    titre: "Rénovation à Clermont (Oise) : vos travaux",
+    description: "Rénover à Clermont (Oise) : PLU, monuments historiques du centre, mouvements de terrain. Cadrage, budget indicatif et entreprises hemea.",
+    h1: "Préparer une rénovation à Clermont, dans l'Oise.",
+    chapo: "Clermont est une ville en pente, avec un centre ancien riche en monuments. Avant de chiffrer une extension, une façade ou une toiture, deux vérifications comptent : ce que dit le sous-sol et ce que protège le patrimoine.",
+    urbanisme: {
+      titre: "Un PLU communal et un guichet en ligne partagé",
+      paragraphes: [
+        "Le plan local d'urbanisme de Clermont a été approuvé le 12 mars 2019. Il se télécharge sur le site de la ville, dont le service urbanisme reçoit sur rendez-vous. Vérifiez avec lui la version du règlement en vigueur à la date de votre dépôt.",
+        "Les déclarations préalables et les permis peuvent être déposés en ligne sur Urba+, le guichet commun aux 18 communes du Pays du Clermontois. L'intercommunalité a aussi travaillé à un plan local d'urbanisme intercommunal (PLUi-HM), dont le projet d'aménagement a été rédigé en janvier 2025 : demandez où il en est si votre projet est prévu à moyen terme.",
+      ],
+    },
+    patrimoine: {
+      titre: "Mouvements de terrain et monuments : deux points à vérifier",
+      paragraphes: [
+        "Depuis le 20 février 1989, la commune est couverte par un plan de prévention des risques liés aux mouvements de terrain, de type glissement. Son règlement distingue des zones rouge, bleue et blanche. En zone rouge, les travaux sont très encadrés et modifier un bâtiment existant suppose une étude préalable de l'impact sur la stabilité.",
+        "Le rapport de présentation du PLU signale aussi des secteurs sensibles à l'effondrement de cavités, et un aléa fort ou moyen de retrait-gonflement des argiles sur environ 15 % de la commune, surtout dans la vallée de la Brêche. Pour une extension ou un terrassement, ces points se regardent avant tout budget.",
+        "Dans le centre, l'ancien donjon est inscrit aux monuments historiques depuis 1950, comme les façades avec tourelle de l'ancienne sous-préfecture (1927) et la façade du 4 place de l'Hôtel-de-Ville (1998). Le PLU recense également l'hôtel de ville, l'église Saint-Samson et la porte Nointel. Aux abords de ces monuments, des travaux de façade, de toiture ou de menuiseries peuvent demander l'accord de l'architecte des Bâtiments de France : vérifiez votre adresse sur l'Atlas des patrimoines.",
+      ],
+    },
+    franceRenov: [
+      "L'ADIL de l'Oise tient une permanence France Rénov' à Clermont, 9 rue Henri Breuil, le premier jeudi du mois de 14 h à 17 h, uniquement sur rendez-vous (03 44 48 61 30 ou en ligne).",
+      "Ce conseil public et gratuit vous aide à repérer les aides mobilisables. Mon rôle est complémentaire : cadrer le projet, estimer une enveloppe et consulter des entreprises labellisées hemea.",
+    ],
+    guides: [
+      { titre: "Aménager ses combles : quelles autorisations et quel budget ?", href: "/blog/amenager-combles-maison-oise-somme/" },
+      { titre: "Visiter une maison ancienne : ce qu'il faut vérifier", href: "/blog/premiere-visite-maison-ancienne-oise-somme/" },
+      ...guidesCommuns,
+    ],
+    faq: [
+      { q: "Mon terrain à Clermont est-il concerné par les mouvements de terrain ?", r: "Cela dépend de sa zone. Le plan de prévention des risques distingue des zones rouge, bleue et blanche : le service urbanisme de la ville peut vous indiquer celle de votre parcelle. À faire avant de chiffrer une extension, un terrassement ou une reprise de structure." },
+      { q: "Faut-il l'accord de l'architecte des Bâtiments de France dans le centre de Clermont ?", r: "C'est possible : plusieurs monuments historiques se trouvent dans le centre. Si votre adresse est dans leurs abords, les travaux qui modifient l'aspect extérieur demandent son accord. L'Atlas des patrimoines permet de le vérifier." },
+      { q: "Où déposer une déclaration préalable à Clermont ?", r: "En ligne, sur le guichet Urba+ partagé par les 18 communes du Pays du Clermontois, ou auprès du service urbanisme de la ville, qui reçoit sur rendez-vous." },
+    ],
+    sources: [
+      { titre: "Ville de Clermont : urbanisme, PLU approuvé le 12 mars 2019 et guichet Urba+ (consulté le 16 décembre 2026)", url: "https://www.clermont-oise.fr/mairie/urbanisme/" },
+      { titre: "Ville de Clermont : rapport de présentation du PLU (risques, cavités, argiles, monuments)", url: "https://www.clermont-oise.fr/wp-content/uploads/PLU-2016/(1)2_1a_Clermont_Diag_EIE_modif%20simpl.pdf" },
+      { titre: "Préfecture de l'Oise : règlement du plan d'exposition aux risques de mouvements de terrain de Clermont", url: "https://www.oise.gouv.fr/contenu/telechargement/9839/66673/file/R%C3%A8glement%20Clermont%20.pdf" },
+      { titre: "Pays du Clermontois : projet d'aménagement du PLUi-HM (version du 23 janvier 2025)", url: "https://www.breuillesec.fr/wp-content/uploads/2025/02/PADD-CLERMONTOIS-VF-23.01.25.pdf" },
+      { titre: "Ministère de la Culture, base Mérimée : ancien donjon de Clermont", url: "https://pop.culture.gouv.fr/notice/merimee/PA00114598" },
+      { titre: "Ministère de la Culture, base Mérimée : ancienne sous-préfecture de Clermont", url: "https://pop.culture.gouv.fr/notice/merimee/PA00114603" },
+      { titre: "Ministère de la Culture, base Mérimée : hôtel particulier, 4 place de l'Hôtel-de-Ville", url: "https://pop.culture.gouv.fr/notice/merimee/PA60000015" },
+      { titre: "ADIL de l'Oise : horaires et permanences (consulté le 16 décembre 2026)", url: "https://www.anil.org/adil-60/horaires-et-permanences/" },
+      ABF, ATLAS,
+    ],
+    majLe: "2026-12-16",
   },
 ];

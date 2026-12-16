@@ -7,7 +7,7 @@ import AmbassadorCallout from "../../components/AmbassadorCallout.astro";
 const enResume = [
   "<strong>Location :</strong> les logements classés G sont interdits à la location depuis 2025, les F le seront au 1er janvier 2028, les E en 2034.",
   "<strong>Vente :</strong> un audit énergétique est obligatoire pour vendre une maison classée E, F ou G.",
-  "<strong>DPE 2026 :</strong> le coefficient de l'électricité est passé de 2,3 à 1,9 ; un logement chauffé à l'électricité peut gagner une classe sans travaux.",
+  "<strong>DPE 2027 :</strong> le coefficient de l'électricité, déjà abaissé à 1,9 en 2026, passe à 1,7 au 1er janvier 2027 ; un logement chauffé à l'électricité peut gagner une classe sans travaux.",
   "<strong>Bâti ancien :</strong> isolants perspirants indispensables sur brique, craie ou torchis, sinon l'humidité reste piégée dans les murs.",
   "<strong>Aides :</strong> MaPrimeRénov' rénovation d'ampleur finance de 10 % à 80 % des travaux selon les revenus, pour un gain d'au moins 2 classes.",
 ];
@@ -15,14 +15,14 @@ const enResume = [
 const sommaire = [
   { id: "calendrier", libelle: "Le calendrier des interdictions" },
   { id: "vente", libelle: "Vendre un logement énergivore" },
-  { id: "dpe-2026", libelle: "Ce qui change dans le DPE en 2026" },
+  { id: "dpe-2026", libelle: "Ce qui change dans le DPE en 2026 et 2027" },
   { id: "travaux", libelle: "Les travaux prioritaires" },
   { id: "financer", libelle: "Financer les travaux" },
 ];
 
 const faq = [
   { q: "Mon locataire est déjà en place : que se passe-t-il en 2028 si mon logement est classé F ?", r: "À partir du 1er janvier 2028, un logement classé F ne respecte plus le critère de décence énergétique. Le locataire peut alors demander la mise en conformité. Mieux vaut anticiper les travaux, qui demandent plusieurs mois entre audit, devis et chantier." },
-  { q: "Mon DPE est-il encore valable ?", r: "Un DPE est valable 10 ans, mais ceux réalisés avant le 1er juillet 2021 ne sont plus valides. Avec le changement de coefficient de l'électricité en 2026, un logement chauffé à l'électricité peut obtenir une meilleure classe : il peut être utile de faire actualiser le diagnostic." },
+  { q: "Mon DPE est-il encore valable ?", r: "Un DPE est valable 10 ans, mais ceux réalisés avant le 1er juillet 2021 ne sont plus valides. Le coefficient de l'électricité baisse de nouveau au 1er janvier 2027 (1,7 au lieu de 1,9) : si le recalcul améliore la classe, le DPE peut être mis à jour gratuitement, sans nouvelle visite, sur l'Observatoire DPE-Audit de l'ADEME." },
   { q: "L'audit énergétique est-il à la charge du vendeur ?", r: "Oui. Pour une maison classée E, F ou G, c'est au vendeur de faire réaliser l'audit et de le remettre dès la première visite." },
   { q: "Peut-on isoler une maison en brique par l'extérieur ?", r: "C'est possible avec des isolants et des enduits perspirants, mais souvent délicat sur une façade de caractère ou en secteur protégé. L'isolation par l'intérieur avec des matériaux biosourcés est fréquemment retenue dans le bâti picard." },
 ];
@@ -36,7 +36,7 @@ const faq = [
   surtitre="Énergie & réglementation · Oise (60) & Somme (80)"
   fil="DPE et passoires thermiques"
   publie="2026-10-12"
-  majLe="2026-12-09"
+  majLe="2026-12-16"
   lecture={7}
   enResume={enResume}
   sommaire={sommaire}
@@ -64,8 +64,8 @@ const faq = [
   <Encadre source="Ministère de la Transition écologique" lien="https://www.ecologie.gouv.fr/politiques-publiques/savoir-renovation-energetique">
     <p>L'interdiction s'applique à partir de 2025 pour les logements classés G, de 2028 pour les F et de 2034 pour les E.</p>
   </Encadre>
-  <Encadre titre="Un projet de loi en cours de discussion" source="Assemblée nationale, dossier législatif du projet de loi visant la relance et la décentralisation du logement (consulté le 9 décembre 2026)" lien="https://www.assemblee-nationale.fr/dyn/17/dossiers/PJL_relance_decentralisation_logement_2">
-    <p>Le Parlement examine un projet de loi sur le logement qui modifie les obligations de mise en conformité énergétique des logements loués. Les deux assemblées n'ont pas adopté la même version (désaccord en commission mixte paritaire), et le texte est en nouvelle lecture à l'Assemblée nationale depuis le 4 décembre 2026. Tant qu'il n'est pas définitivement adopté et publié au Journal officiel, le calendrier ci-dessus reste celui qui s'applique. Cette page sera mise à jour dès la publication de la loi.</p>
+  <Encadre titre="Un projet de loi en cours de discussion" source="LCP-Assemblée nationale, article du 15 décembre 2026 (consulté le 16 décembre 2026)" lien="https://lcp.fr/actualites/logement-le-projet-de-loi-destine-a-relancer-la-construction-et-le-marche-locatif-de">
+    <p>Le Parlement examine un projet de loi sur le logement qui modifie les obligations de mise en conformité énergétique des logements loués. Les deux assemblées n'ont pas adopté la même version (désaccord en commission mixte paritaire), et le texte est débattu en nouvelle lecture dans l'hémicycle de l'Assemblée nationale depuis le 15 décembre 2026, avant un retour au Sénat. Tant qu'il n'est pas définitivement adopté et publié au Journal officiel, le calendrier ci-dessus reste celui qui s'applique. Cette page sera mise à jour dès la publication de la loi.</p>
   </Encadre>
 
   <h2 id="vente">Que faut-il prévoir pour vendre un logement énergivore ?</h2>
@@ -75,11 +75,15 @@ const faq = [
     Il aide l'acheteur à se projeter, mais il ne remplace pas des devis d'entreprises : c'est là qu'un cadrage des travaux devient utile.
   </p>
 
-  <h2 id="dpe-2026">Qu'est-ce qui change dans le DPE en 2026 ?</h2>
+  <h2 id="dpe-2026">Qu'est-ce qui change dans le DPE en 2026 et en 2027 ?</h2>
   <p>
     Depuis le 1er janvier 2026, le coefficient appliqué à l'électricité dans le calcul du DPE est passé de 2,3 à 1,9.
-    Un logement chauffé à l'électricité peut donc gagner une classe sans travaux. Avant de chiffrer quoi que ce soit, vérifiez que votre diagnostic est à jour.
+    Il baisse de nouveau, à 1,7, au 1<sup>er</sup> janvier 2027.
+    Un logement chauffé à l'électricité peut donc gagner une classe sans travaux, sans que ce soit systématique. Avant de chiffrer quoi que ce soit, vérifiez que votre diagnostic est à jour.
   </p>
+  <Encadre source="Service-Public.fr, actualité « recalcul du DPE » (A18446, publiée le 1er septembre 2026), consultée le 16 décembre 2026" lien="https://www.service-public.gouv.fr/particuliers/actualites/A18446">
+    <p>À partir du 1<sup>er</sup> janvier 2027, le facteur de conversion de l'électricité est de 1,7 au lieu de 1,9 (arrêté du 19 août 2026). Les DPE déjà réalisés restent valables 10 ans, aucun logement ne voit son étiquette se dégrader du fait de ce changement et, si la classe s'améliore, la mise à jour est gratuite et sans nouvelle visite sur l'Observatoire DPE-Audit de l'ADEME.</p>
+  </Encadre>
 
   <h2 id="travaux">Quels travaux prioriser dans le bâti ancien picard ?</h2>
   <p>

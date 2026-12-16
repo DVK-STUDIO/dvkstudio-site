@@ -9,6 +9,12 @@ export const GET: APIRoute = async () => {
     <link>https://dvkstudio.fr/blog/</link>
     <language>fr</language>
     <item>
+      <title>Aménager ses combles : quelles autorisations et quel budget ?</title>
+      <link>https://dvkstudio.fr/blog/amenager-combles-maison-oise-somme/</link>
+      <description>Hauteur, charpente, déclaration préalable, TVA et prix au m² : les vérifications avant d'aménager les combles d'une maison de l'Oise ou de la Somme.</description>
+      <pubDate>Wed, 16 Dec 2026 06:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Vendre ou louer un bien : quels travaux le valorisent vraiment ?</title>
       <link>https://dvkstudio.fr/blog/travaux-valoriser-bien-avant-vente-location-oise-somme/</link>
       <description>Toiture, électricité, DPE, salle de bains : quels travaux engager avant de vendre ou louer un bien dans l'Oise et la Somme, et lesquels laisser à l'acheteur.</description>
