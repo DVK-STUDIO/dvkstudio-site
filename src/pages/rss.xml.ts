@@ -9,6 +9,12 @@ export const GET: APIRoute = async () => {
     <link>https://dvkstudio.fr/blog/</link>
     <language>fr</language>
     <item>
+      <title>Rénover sa salle de bains : quel budget et quelles aides ?</title>
+      <link>https://dvkstudio.fr/blog/renover-salle-de-bains-prix-aides-oise-somme/</link>
+      <description>Prix au m², baignoire remplacée par une douche, TVA à 10 %, MaPrimeAdapt' : les repères pour rénover une salle de bains dans l'Oise ou la Somme.</description>
+      <pubDate>Wed, 23 Dec 2026 06:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Aménager ses combles : quelles autorisations et quel budget ?</title>
       <link>https://dvkstudio.fr/blog/amenager-combles-maison-oise-somme/</link>
       <description>Hauteur, charpente, déclaration préalable, TVA et prix au m² : les vérifications avant d'aménager les combles d'une maison de l'Oise ou de la Somme.</description>
