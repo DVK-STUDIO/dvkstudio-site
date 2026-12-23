@@ -1,0 +1,154 @@
+---
+import FicheConseil from "../../components/fiche/FicheConseil.astro";
+import Encadre from "../../components/fiche/Encadre.astro";
+import Tableau from "../../components/fiche/Tableau.astro";
+import AmbassadorCallout from "../../components/AmbassadorCallout.astro";
+
+const enResume = [
+  "<strong>Repères hemea :</strong> de 700 à 950 €/m² pour une rénovation partielle, de 900 à 1 300 €/m² pour une rénovation complète, jusqu'à 2 000 €/m² en haut de gamme. Seuls les devis détaillés des artisans font foi.",
+  "<strong>Baignoire remplacée par une douche :</strong> hemea situe ce chantier entre 1 500 et 5 000 €, pour 2 à 5 jours de travaux.",
+  "<strong>TVA :</strong> 10 % pour les travaux et les équipements incorporés au bâti, dans un logement achevé depuis plus de deux ans. Plus d'attestation à remplir : une mention sur le devis ou la facture suffit.",
+  "<strong>MaPrimeAdapt' :</strong> 50 ou 70 % des travaux d'adaptation, dans la limite de 22 000 € HT, pour les personnes de 70 ans et plus, ou de 60 à 69 ans en perte d'autonomie, sous conditions de ressources.",
+  "<strong>La règle d'or :</strong> l'eau, l'évacuation et l'étanchéité d'abord, le carrelage et les meubles ensuite.",
+];
+
+const sommaire = [
+  { id: "projet", libelle: "Rafraîchir ou tout refaire ?" },
+  { id: "budget", libelle: "Quel budget prévoir ?" },
+  { id: "douche", libelle: "Remplacer la baignoire par une douche" },
+  { id: "technique", libelle: "Les points techniques à ne pas négliger" },
+  { id: "aides", libelle: "TVA et aides" },
+  { id: "valeur", libelle: "Une salle de bains valorise-t-elle le bien ?" },
+  { id: "ordre", libelle: "Dans quel ordre avancer ?" },
+];
+
+const faq = [
+  { q: "Combien de temps dure la rénovation d'une salle de bains ?", r: "hemea compte une à trois semaines selon l'ampleur de la plomberie, et deux à cinq jours pour un simple remplacement de baignoire par une douche. Prévoyez une solution de repli si c'est la seule salle d'eau de la maison." },
+  { q: "Faut-il une autorisation d'urbanisme pour refaire une salle de bains ?", r: "Non, en principe, si les travaux restent à l'intérieur et ne changent ni l'aspect extérieur ni la surface. Créer une fenêtre, ou une salle d'eau dans des combles qui ne comptaient pas comme surface de plancher, peut en revanche demander une déclaration préalable. En copropriété, interrogez le syndic avant de toucher aux canalisations communes." },
+  { q: "Peut-on obtenir MaPrimeAdapt' si l'on est locataire ?", r: "Oui. L'aide est ouverte aux locataires du parc privé comme aux propriétaires occupants, pour leur résidence principale, à condition d'avoir l'accord du bailleur et de remplir les conditions d'âge ou de perte d'autonomie et de ressources." },
+  { q: "Les prix hemea valent-ils devis ?", r: "Non. Ce sont des repères indicatifs, utiles pour préparer une enveloppe. Le prix réel dépend de l'état des réseaux, des matériaux choisis et de l'accès au chantier : seuls les devis détaillés des artisans, établis après visite, font foi." },
+];
+---
+
+<FicheConseil
+  titre="Rénover sa salle de bains : prix et aides"
+  description="Prix au m², baignoire remplacée par une douche, TVA à 10 %, MaPrimeAdapt' : les repères pour rénover une salle de bains dans l'Oise ou la Somme."
+  chemin="/blog/renover-salle-de-bains-prix-aides-oise-somme/"
+  h1="Rénover sa salle de bains : quel budget et quelles aides ?"
+  surtitre="Valoriser son patrimoine · Oise (60) & Somme (80)"
+  fil="Rénover sa salle de bains"
+  publie="2026-12-23"
+  majLe="2026-12-23"
+  lecture={6}
+  enResume={enResume}
+  sommaire={sommaire}
+  faq={faq}
+  bouton="blog_salle_de_bains"
+  appel="Vous pensez à refaire votre salle de bains dans l'Oise ou la Somme ? Échangeons par téléphone ou en visio sur votre projet, les points à vérifier et une enveloppe indicative."
+  zebre={{ pose: "conseil", titre: "Ouvrez le placard sous l'évier", texte: "Avant de choisir une faïence, regardez d'où vient l'eau et où elle repart. Le diamètre et la pente de l'évacuation décident souvent de l'emplacement de la future douche." }}
+>
+  <p slot="chapo">
+    C'est la pièce que l'on utilise chaque jour, et souvent la première que regarde un acheteur.
+    Dans les maisons anciennes de l'Oise et de la Somme, la salle de bains a parfois été installée après coup, sous un escalier, dans une ancienne chambre ou sous les toits, avec des réseaux posés au fil des années.
+    Voici les repères de prix à garder en tête, les points techniques qui font la différence et les aides auxquelles vous pouvez prétendre.
+  </p>
+
+  <h2 id="projet">Rafraîchir ou tout refaire ?</h2>
+  <p>Tout dépend de ce que l'on trouve derrière le carrelage. Trois niveaux de projet se distinguent :</p>
+  <ul>
+    <li><strong>Le rafraîchissement :</strong> on garde l'implantation et les arrivées d'eau, on change la robinetterie, le meuble vasque, un revêtement ou une paroi de douche.</li>
+    <li><strong>La rénovation complète :</strong> on dépose tout, on reprend la plomberie, l'électricité et l'étanchéité, puis on refait sols et murs.</li>
+    <li><strong>Le réagencement :</strong> on déplace la douche, les toilettes ou le lavabo. C'est là que la plomberie et l'évacuation pèsent le plus lourd.</li>
+  </ul>
+  <p>
+    Dans une maison ancienne, regardez l'état des tuyaux, la présence de traces d'humidité au pied des murs et la façon dont la pièce est ventilée.
+    Les indices à repérer sont détaillés dans <a href="/blog/premiere-visite-maison-ancienne-oise-somme/">mon guide sur la visite d'une maison ancienne</a>.
+  </p>
+
+  <h2 id="budget">Quel budget prévoir ?</h2>
+  <p>Les repères ci-dessous sont publiés par hemea. Ils incluent le sol, les revêtements, la douche ou la baignoire et la remise à niveau des arrivées d'eau.</p>
+  <Tableau
+    legende="Repères de prix indicatifs pour rénover une salle de bains"
+    entetes={["Projet ou poste", "Repère hemea"]}
+    lignes={[
+      ["Rénovation partielle", "700 à 950 €/m²"],
+      ["Rénovation complète", "900 à 1 300 €/m²"],
+      ["Rénovation haut de gamme", "jusqu'à 2 000 €/m²"],
+      ["Raccordement eau et sanitaires", "1 500 à 3 000 €, jusqu'à 5 000 € si l'agencement change"],
+      ["Électricité de la pièce", "1 000 à 3 000 €"],
+      ["Carrelage", "30 à 80 €/m², jusqu'à 150 €/m² en haut de gamme"],
+      ["Meuble-lavabo", "200 à 1 000 €"],
+    ]}
+    note="Repères publiés par hemea (<a href='https://www.hemea.com/fr/renovation/salle-de-bain/prix' target='_blank' rel='noopener noreferrer'>prix d'une rénovation de salle de bains</a> et <a href='https://www.hemea.com/fr/renovation/salle-de-bain' target='_blank' rel='noopener noreferrer'>guide de la rénovation de salle de bains</a>), consultés le 23 décembre 2026. Fourchettes indicatives, hors aides : seuls les devis détaillés des artisans, établis après visite, font foi."
+  />
+  <p>
+    Pour une petite salle de bains de 5 m², hemea situe le budget entre 4 500 et 6 500 € pour une rénovation partielle, et entre 8 000 et 10 000 € pour une rénovation complète.
+    Gardez une réserve pour ce que révèle la dépose : un plancher abîmé par une fuite ancienne, une évacuation à reprendre. La méthode est expliquée dans <a href="/blog/reserve-imprevus-budget-travaux-renovation/">mon guide sur la réserve pour imprévus</a>.
+  </p>
+
+  <AmbassadorCallout
+    pose="reflexion"
+    title="Comparer des devis comparables"
+    quote="Un devis peut sembler moins cher parce qu'il oublie la dépose, l'évacuation des gravats ou l'étanchéité sous le carrelage. Mettez les lignes côte à côte avant de regarder le total."
+  />
+
+  <h2 id="douche">Remplacer la baignoire par une douche : combien et en combien de temps ?</h2>
+  <p>
+    C'est le chantier le plus demandé, pour le confort comme pour anticiper l'avancée en âge.
+    hemea l'estime entre 1 500 et 5 000 € selon les matériaux, pour deux à cinq jours de travaux. Son exemple de devis, avec receveur extra-plat, parois vitrées, reprise de la plomberie et faïence, s'élève à environ 3 900 € TTC.
+  </p>
+  <p>
+    Une douche à l'italienne, de plain-pied, coûte davantage : il faut souvent décaisser le sol pour loger l'évacuation et la pente. Sur un plancher bois ancien, ce décaissement n'est pas toujours possible ; un receveur extra-plat est alors un bon compromis.
+  </p>
+
+  <h2 id="technique">Quels points techniques ne pas négliger ?</h2>
+  <ul>
+    <li><strong>L'évacuation :</strong> une douche a besoin d'une pente suffisante jusqu'à la descente d'eaux usées. Plus elle en est loin, plus il faut de hauteur.</li>
+    <li><strong>L'étanchéité :</strong> sous le carrelage, une couche d'étanchéité protège les murs et le plancher. C'est invisible une fois posé, et c'est ce qui évite les dégâts des années plus tard.</li>
+    <li><strong>La ventilation :</strong> une pièce d'eau sans aération efficace s'abîme vite. Si vous changez les fenêtres de la maison, pensez aussi à l'évacuation de l'air humide.</li>
+    <li><strong>L'électricité :</strong> une pièce d'eau obéit à des règles de sécurité propres, pour les prises, l'éclairage et le chauffage. Confiez-la à un électricien.</li>
+    <li><strong>Le support :</strong> dans une maison en brique ou à pans de bois, les murs anciens doivent pouvoir sécher. Le choix des plaques et des revêtements se fait avec l'artisan, selon l'état du mur.</li>
+  </ul>
+  <p>
+    Vous installez une salle d'eau sous les toits ? Le plancher doit supporter le poids d'une baignoire pleine ou d'un receveur maçonné : voir <a href="/blog/amenager-combles-maison-oise-somme/">mon guide sur l'aménagement des combles</a>.
+  </p>
+
+  <h2 id="aides">Quelle TVA et quelles aides ?</h2>
+  <Encadre titre="TVA à 10 %" source="impots.gouv.fr, taux de TVA pour les travaux dans les logements (page modifiée le 14 octobre 2026), consultée le 23 décembre 2026" lien="https://www.impots.gouv.fr/professionnel/questions/quel-taux-de-tva-appliquer-pour-les-travaux-realises-dans-les-logements">
+    <p>Dans un logement achevé depuis plus de deux ans, les travaux d'amélioration, de transformation et d'entretien relèvent du taux de 10 %, y compris les équipements de salle de bains qui s'incorporent au bâti. Les équipements achetés directement par le particulier restent à 20 %. Depuis le 1<sup>er</sup> mars 2025, l'attestation n'est plus requise : vous certifiez que les conditions sont remplies par une mention sur le devis ou la facture.</p>
+  </Encadre>
+  <Encadre titre="MaPrimeAdapt'" source="Service-Public.fr, MaPrimeAdapt' (F37501, vérifiée le 1er janvier 2026) et portail national pour les personnes âgées (mis à jour le 2 février 2026), consultés le 23 décembre 2026" lien="https://www.service-public.gouv.fr/particuliers/vosdroits/F37501?lang=en">
+    <p>MaPrimeAdapt' finance l'adaptation du logement à la perte d'autonomie, par exemple le remplacement d'une baignoire par une douche de plain-pied ou la pose de barres d'appui. Elle s'adresse aux personnes de 70 ans et plus, ou de 60 à 69 ans classées en GIR, ainsi qu'aux personnes en situation de handicap, propriétaires occupants ou locataires du parc privé, sous conditions de ressources. Elle couvre 70 % des travaux pour les ménages aux ressources très modestes et 50 % pour les ménages modestes, dans la limite de 22 000 € HT de travaux. La demande se fait en ligne auprès de l'Anah, avec un accompagnateur agréé, et les travaux ne doivent pas commencer avant l'accord.</p>
+  </Encadre>
+  <p>
+    Pour savoir si vous y avez droit, un conseiller France Rénov', public et gratuit, répond au 0 808 800 700. Une rénovation de salle de bains purement esthétique ne relève pas de MaPrimeRénov', qui finance la rénovation énergétique.
+  </p>
+
+  <h2 id="valeur">Une salle de bains rénovée valorise-t-elle le bien ?</h2>
+  <p>
+    Une salle de bains propre, saine et fonctionnelle rassure un acheteur ou un locataire, surtout dans une maison ancienne où l'on craint l'humidité. Il n'existe pas de plus-value automatique : le résultat dépend du marché local, et votre agent immobilier est le mieux placé pour l'estimer.
+  </p>
+  <p>
+    Ce qui compte le jour de la vente, c'est de pouvoir montrer des factures et les assurances des entreprises : voir <a href="/blog/vendre-maison-apres-travaux-documents-garanties/">les documents qui valorisent vos travaux</a>.
+    Pour un agent immobilier ou un marchand de biens, une salle de bains à reprendre se chiffre facilement avec ces repères : de quoi présenter une enveloppe indicative plutôt qu'un point d'interrogation. D'autres priorités figurent dans <a href="/blog/travaux-valoriser-bien-avant-vente-location-oise-somme/">mon guide sur les travaux qui valorisent un bien</a>.
+  </p>
+
+  <AmbassadorCallout
+    pose="terrain"
+    title="Penser à demain"
+    quote="Une douche sans ressaut et un mur renforcé pour une future barre d'appui ne coûtent pas grand-chose pendant le chantier. Les ajouter plus tard, c'est recasser la faïence."
+  />
+
+  <h2 id="ordre">Dans quel ordre avancer ?</h2>
+  <ol>
+    <li><strong>Observer</strong> l'existant : arrivées d'eau, évacuation, ventilation, état du plancher et des murs.</li>
+    <li><strong>Dessiner</strong> l'agencement : emplacement de la douche, du lavabo et des toilettes, en fonction de l'évacuation.</li>
+    <li><strong>Vérifier les aides</strong> avec France Rénov' avant de signer, surtout pour MaPrimeAdapt'.</li>
+    <li><strong>Comparer</strong> des devis détaillés, avec le même périmètre et le même taux de TVA.</li>
+    <li><strong>Réaliser</strong> dans l'ordre : dépose, plomberie et électricité, cloisons et étanchéité, carrelage et faïence, équipements, finitions.</li>
+  </ol>
+  <p>
+    Chef de projet travaux hemea, je vous aide à cadrer le projet, à estimer une enveloppe et à consulter des entreprises auditées par hemea. <a href="/plans-visuels/">Un plan 2D et des vues 3D</a>, en option, aident à choisir l'agencement :
+    ce sont des plans et budgets indicatifs, établis pour un pré-chiffrage. Les travaux sont réalisés par les entreprises que vous retenez, et les paiements sont débloqués étape par étape depuis un compte séquestre hemea.
+  </p>
+</FicheConseil>
