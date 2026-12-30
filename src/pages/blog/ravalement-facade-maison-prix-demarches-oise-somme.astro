@@ -1,0 +1,180 @@
+---
+import FicheConseil from "../../components/fiche/FicheConseil.astro";
+import Encadre from "../../components/fiche/Encadre.astro";
+import Tableau from "../../components/fiche/Tableau.astro";
+import AmbassadorCallout from "../../components/AmbassadorCallout.astro";
+
+const enResume = [
+  "<strong>Autorisation :</strong> un ravalement à l'identique ne demande en principe aucune autorisation, sauf en secteur protégé ou si la commune l'a décidé. Changer la couleur ou les matériaux demande une déclaration préalable.",
+  "<strong>Isolation :</strong> la loi impose d'isoler lors d'un ravalement important, sauf impossibilité technique ou juridique ou disproportion manifeste. Une isolation par l'extérieur demande toujours une déclaration préalable.",
+  "<strong>Bâti ancien :</strong> brique, pierre, torchis et enduits à la chaux demandent des produits qui laissent respirer le mur.",
+  "<strong>Repères hemea :</strong> de 40 à 150 €/m² pour un ravalement, échafaudage compris, selon l'état de la façade et la finition. Seuls les devis détaillés des artisans font foi.",
+  "<strong>Calendrier :</strong> préparer le dossier en hiver permet de lancer le chantier au printemps, quand le temps sec se prête aux enduits et aux peintures.",
+];
+
+const sommaire = [
+  { id: "quand", libelle: "Quand faut-il ravaler sa façade ?" },
+  { id: "autorisation", libelle: "Quelle autorisation demander ?" },
+  { id: "isoler", libelle: "Faut-il isoler en même temps ?" },
+  { id: "ancien", libelle: "Brique, pierre, torchis : quelles précautions ?" },
+  { id: "budget", libelle: "Quel budget prévoir ?" },
+  { id: "aides", libelle: "Quelle TVA et quelles aides ?" },
+  { id: "ordre", libelle: "Dans quel ordre avancer ?" },
+];
+
+const faq = [
+  { q: "Faut-il une autorisation pour repeindre sa façade de la même couleur ?", r: "En principe non : un ravalement qui garde la même couleur et les mêmes matériaux ne demande pas d'autorisation d'urbanisme. Il faut en revanche une déclaration préalable si la maison est en secteur protégé (abords d'un monument historique, site patrimonial remarquable, site inscrit ou classé) ou si la commune a décidé de soumettre les ravalements à déclaration. Renseignez-vous auprès du service urbanisme de votre mairie." },
+  { q: "Le ravalement est-il obligatoire tous les dix ans ?", r: "Seulement dans les communes concernées par un arrêté préfectoral. Dans ce cas, le ravalement doit être fait au moins une fois tous les dix ans, sur injonction du maire. Sans arrêté, aucune périodicité n'est imposée, mais la façade doit rester en bon état." },
+  { q: "Suis-je obligé d'isoler par l'extérieur si je refais mon enduit ?", r: "L'obligation d'isoler s'applique aux travaux importants de ravalement, sauf si l'isolation n'est pas réalisable techniquement ou juridiquement, ou si ses inconvénients sont manifestement disproportionnés par rapport à ses avantages. Selon la fiche de l'ADEME, les murs en pierre, en torchis ou enduits à la chaux ne sont pas concernés. Faites vérifier votre cas par un professionnel avant de signer le devis." },
+  { q: "Quel taux de TVA s'applique à un ravalement ?", r: "Dans un logement achevé depuis plus de deux ans, les travaux d'entretien et d'amélioration relèvent en principe du taux de 10 %, et les travaux d'isolation éligibles du taux de 5,5 %. Le taux est indiqué sur le devis : comparez les offres à taux égal." },
+];
+---
+
+<FicheConseil
+  titre="Ravalement de façade : prix et démarches"
+  description="Autorisation, obligation d'isoler, bâti ancien en brique ou en torchis, prix au m² et TVA : les repères avant de ravaler une façade dans l'Oise ou la Somme."
+  chemin="/blog/ravalement-facade-maison-prix-demarches-oise-somme/"
+  h1="Ravalement de façade : quelles démarches et quel budget ?"
+  surtitre="Nouveaux projets · Oise (60) & Somme (80)"
+  fil="Ravalement de façade"
+  publie="2026-12-30"
+  majLe="2026-12-30"
+  lecture={7}
+  enResume={enResume}
+  sommaire={sommaire}
+  faq={faq}
+  bouton="blog_ravalement_facade"
+  appel="Vous prévoyez de refaire la façade de votre maison dans l'Oise ou la Somme ? Échangeons par téléphone ou en visio sur les démarches, l'isolation possible et une enveloppe indicative."
+  zebre={{ pose: "terrain", titre: "Regarder le mur avant la couleur", texte: "Avant de choisir une teinte, faites le tour de la maison : fissures, joints creusés, enduit qui sonne creux, traces d'humidité au pied du mur. Ce sont eux qui font le prix du chantier." }}
+>
+  <p slot="chapo">
+    Un enduit qui se fissure, une brique encrassée, une peinture qui s'écaille : la façade est la première chose que l'on voit d'une maison, et la première qui la protège de la pluie.
+    Dans l'Oise et la Somme, où la brique, la pierre calcaire et le torchis se côtoient, un ravalement réussi commence par le bon diagnostic et la bonne démarche en mairie.
+    Voici ce qu'il faut savoir sur les autorisations, l'obligation d'isoler, les précautions du bâti ancien et les repères de prix, pour lancer le chantier au printemps.
+  </p>
+
+  <h2 id="quand">Quand faut-il ravaler sa façade ?</h2>
+  <p>Un ravalement s'impose dès que la façade ne protège plus correctement le mur. Les signes à surveiller :</p>
+  <ul>
+    <li><strong>Les fissures :</strong> fines et superficielles, elles se traitent pendant le ravalement ; larges, en escalier ou qui s'élargissent, elles demandent d'abord l'avis d'un professionnel de la structure.</li>
+    <li><strong>Les joints :</strong> dans une façade en brique, des joints creusés laissent entrer l'eau.</li>
+    <li><strong>L'enduit :</strong> un enduit qui sonne creux ou se décolle par plaques doit être repris.</li>
+    <li><strong>L'humidité :</strong> mousses, salpêtre ou traces au pied du mur signalent un problème d'eau à traiter avant toute finition.</li>
+  </ul>
+  <Encadre source="Justice.fr, fréquence du ravalement de façade (fiche mise à jour le 6 mars 2026), consultée le 30 décembre 2026" lien="https://www.justice.fr/fiche/ravalement-facade-immeuble-frequence-realise">
+    <p>Le ravalement n'est obligatoire à intervalle régulier que dans les communes concernées par un arrêté préfectoral : il doit alors être réalisé au moins une fois tous les dix ans, sur injonction du maire. Ailleurs, aucune périodicité n'est fixée, mais la façade doit être maintenue en bon état de propreté. Le service urbanisme de la mairie vous dira si votre commune est concernée.</p>
+  </Encadre>
+
+  <h2 id="autorisation">Quelle autorisation demander ?</h2>
+  <p>Tout dépend de l'aspect final de la façade et de l'endroit où se trouve la maison :</p>
+  <Tableau
+    legende="Ravalement : la démarche selon votre projet"
+    entetes={["Votre projet", "Hors secteur protégé", "En secteur protégé"]}
+    lignes={[
+      ["Ravalement à l'identique (même couleur, mêmes matériaux)", "Aucune autorisation, sauf si la commune a soumis les ravalements à déclaration", "Déclaration préalable"],
+      ["Changement de couleur ou de matériaux", "Déclaration préalable", "Déclaration préalable"],
+      ["Isolation thermique par l'extérieur", "Déclaration préalable", "Déclaration préalable"],
+    ]}
+    note="Secteurs protégés : abords d'un monument historique, site patrimonial remarquable, site inscrit ou classé, notamment. Dans ces secteurs, le délai d'instruction peut être allongé d'un mois et l'architecte des Bâtiments de France donne son avis."
+  />
+  <Encadre source="Service-Public.fr, autorisation pour ravaler ou repeindre une façade (F36779, vérifiée le 11 décembre 2026) et travaux extérieurs d'une maison (F31473, vérifiée le 23 février 2024), consultées le 30 décembre 2026" lien="https://www.service-public.gouv.fr/particuliers/vosdroits/F36779">
+    <p>Un ravalement qui ne modifie pas la façade ne demande en principe pas d'autorisation, sauf en secteur protégé, pour un immeuble protégé ou si la commune ou l'intercommunalité a délibéré pour l'imposer. Un ravalement qui modifie la couleur ou les matériaux demande une déclaration préalable. L'isolation par l'extérieur, qui change l'aspect de la façade, demande elle aussi une déclaration préalable.</p>
+  </Encadre>
+  <p>
+    Dans l'Oise et la Somme, de nombreux centres-villes sont protégés : à Compiègne par exemple, le centre ancien est un site patrimonial remarquable (voir <a href="/renovation/compiegne/">ma page sur la rénovation à Compiègne</a>).
+    Si l'échafaudage doit être posé sur le trottoir, une autorisation d'occupation de la voie publique se demande aussi en mairie.
+    Les délais et un calendrier type sont détaillés dans <a href="/blog/autorisation-urbanisme-travaux-printemps-oise-somme/">mon guide sur les démarches d'urbanisme</a>.
+  </p>
+
+  <AmbassadorCallout
+    pose="conseil"
+    title="Le nuancier passe par la mairie"
+    quote="Avant de tomber amoureux d'une teinte, demandez au service urbanisme si le règlement local impose des couleurs ou des matériaux. Certaines communes publient un nuancier : c'est une heure gagnée sur l'instruction."
+  />
+
+  <h2 id="isoler">Faut-il isoler en même temps ?</h2>
+  <p>
+    Un échafaudage monté, c'est l'occasion d'isoler les murs par l'extérieur sans perdre de surface habitable. C'est même, dans certains cas, une obligation.
+  </p>
+  <Encadre titre="L'obligation d'isoler lors d'un ravalement important" source="Légifrance, article L173-1 du code de la construction et de l'habitation (en vigueur depuis le 1er juillet 2021), et fiche ADEME « Ravalement, réfection de toiture, aménagement : quand devez-vous isoler ? » diffusée par la DREAL Hauts-de-France, consultées le 30 décembre 2026" lien="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041569859">
+    <p>Lors de travaux importants de ravalement, des travaux d'isolation thermique doivent être réalisés, sauf si l'isolation n'est pas réalisable techniquement ou juridiquement, ou s'il existe une disproportion manifeste entre ses avantages et ses inconvénients. Selon la fiche de l'ADEME, sont visés les ravalements qui portent sur plus de 50 % d'une façade, hors ouvertures, avec réfection à neuf de l'enduit ou remplacement du parement ; un simple nettoyage ou une mise en peinture n'est pas concerné. Les façades en pierre, en terre crue, en torchis, en bois ou enduites à la chaux en sont exclues.</p>
+  </Encadre>
+  <p>
+    La fiche de l'ADEME date de 2017 : faites confirmer votre situation par un conseiller France Rénov' ou par l'entreprise avant de signer.
+    Les exceptions (risque pour le bâti, règles du PLU ou du secteur protégé, qualité architecturale, temps de retour sur investissement trop long) doivent en principe être justifiées par un professionnel.
+  </p>
+  <p>
+    Isoler un seul mur n'a de sens que dans un projet cohérent : toiture, menuiseries et ventilation comptent autant. Si plusieurs postes sont à traiter, regardez
+    <a href="/blog/maprimerenov-renovation-ampleur-oise-somme/">la rénovation d'ampleur</a>, qui finance un bouquet de travaux.
+  </p>
+
+  <h2 id="ancien">Brique, pierre, torchis : quelles précautions ?</h2>
+  <p>
+    Un mur ancien en brique, en pierre calcaire ou en torchis laisse passer la vapeur d'eau. Le couvrir d'un enduit ciment ou d'une peinture étanche enferme l'humidité dans le mur, qui finit par s'abîmer de l'intérieur.
+  </p>
+  <ul>
+    <li><strong>Brique :</strong> un nettoyage doux et une reprise des joints au mortier de chaux suffisent souvent ; un nettoyage trop agressif peut abîmer la brique.</li>
+    <li><strong>Pierre et moellons :</strong> privilégiez les enduits et rejointoiements à la chaux, compatibles avec le mur.</li>
+    <li><strong>Torchis et pans de bois :</strong> l'enduit doit rester souple et respirant ; les bois abîmés se traitent avant la finition.</li>
+  </ul>
+  <p>
+    Les particularités du bâti picard et les isolants adaptés sont détaillés dans <a href="/blog/renover-maison-ancienne-oise-somme-guide-2026/">mon guide sur la rénovation d'une maison ancienne</a>, et pour la brique en ville dans <a href="/blog/renovation-maison-amienoise-somme/">mon guide sur la maison amiénoise</a>.
+  </p>
+
+  <h2 id="budget">Quel budget prévoir ?</h2>
+  <p>
+    Le prix dépend surtout de l'état de la façade, de sa hauteur et de la finition choisie. hemea situe un ravalement complet entre 40 et 150 €/m², échafaudage, fournitures et pose compris. Le détail par poste :
+  </p>
+  <Tableau
+    legende="Repères de prix indicatifs pour un ravalement de façade"
+    entetes={["Poste", "Repère hemea"]}
+    lignes={[
+      ["Location et installation de l'échafaudage", "50 à 250 € par jour"],
+      ["Nettoyage humide (haute pression, nébulisation)", "10 à 30 €/m²"],
+      ["Nettoyage à sec (peeling, ponçage)", "15 à 30 €/m²"],
+      ["Nettoyage par projection (gommage, sablage)", "20 à 70 €/m²"],
+      ["Traitement anti-mousse", "30 à 100 €/m²"],
+      ["Réparation des fissures et des joints", "15 à 120 €/m²"],
+      ["Imperméabilisation", "30 à 100 €/m²"],
+      ["Peinture", "20 à 45 €/m²"],
+      ["Enduit ou crépi", "20 à 80 €/m²"],
+    ]}
+    note="Repères publiés par hemea (<a href='https://www.hemea.com/fr/travaux/ravalement-facade' target='_blank' rel='noopener noreferrer'>ravalement de façade</a>, page mise à jour le 23 décembre 2026), consultés le 30 décembre 2026, sans précision HT ou TTC. Fourchettes indicatives, hors aides : seuls les devis détaillés des artisans, établis après visite, font foi."
+  />
+  <p>
+    Une isolation par l'extérieur change d'échelle : dans <a href="https://www.hemea.com/fr/exemple-devis/ravalement-facade/maison" target="_blank" rel="noopener noreferrer">un exemple de devis publié par hemea</a> (entreprise fictive), la pose d'une isolation en laine de roche est chiffrée à 183,76 € HT/m², hors préparation, échafaudage et finitions.
+    Pensez aux postes annexes : dépose et repose des descentes d'eau pluviale et des luminaires, appuis de fenêtres, protection des abords. Gardez aussi <a href="/blog/reserve-imprevus-budget-travaux-renovation/">une réserve pour imprévus</a> : on découvre souvent l'état réel du mur une fois l'ancien enduit retiré.
+  </p>
+
+  <h2 id="aides">Quelle TVA et quelles aides ?</h2>
+  <Encadre titre="TVA" source="impots.gouv.fr, taux de TVA pour les travaux dans les logements (page modifiée le 14 octobre 2026), consultée le 16 décembre 2026" lien="https://www.impots.gouv.fr/professionnel/questions/quel-taux-de-tva-appliquer-pour-les-travaux-realises-dans-les-logements">
+    <p>Dans un logement achevé depuis plus de deux ans, les travaux d'amélioration, de transformation et d'entretien relèvent en principe du taux de 10 %, et les travaux de rénovation énergétique éligibles du taux de 5,5 %.</p>
+  </Encadre>
+  <p>
+    Un ravalement simple n'ouvre pas droit à MaPrimeRénov'. L'isolation des murs peut en revanche faire partie d'une <a href="/blog/maprimerenov-renovation-ampleur-oise-somme/">rénovation d'ampleur</a>, réservée aux logements classés E, F ou G. Depuis le 1<sup>er</sup> septembre 2026, l'aide par geste est surtout limitée au changement de chauffage.
+    Les barèmes 2027 dépendront de la loi de finances pour 2027, adoptée le 18 décembre 2026 et soumise au Conseil constitutionnel : vérifiez les règles en vigueur avant de déposer un dossier.
+  </p>
+  <p>
+    Un conseiller France Rénov', public et gratuit, fait le point sur les aides possibles. Dans l'Oise, ce conseil est assuré par l'ADIL de l'Oise (siège à Beauvais, 03 44 48 61 30), avec des permanences sur rendez-vous dans plusieurs villes du département.
+  </p>
+
+  <AmbassadorCallout
+    pose="reflexion"
+    title="Le printemps se prépare en janvier"
+    quote="Les enduits et les peintures aiment le temps sec et doux. Pour un chantier au printemps, la déclaration préalable et la comparaison des devis se font maintenant."
+  />
+
+  <h2 id="ordre">Dans quel ordre avancer ?</h2>
+  <ol>
+    <li><strong>Observer</strong> la façade : fissures, joints, enduit, humidité, et faire vérifier les désordres importants.</li>
+    <li><strong>Se renseigner</strong> en mairie : secteur protégé, règles de couleurs et de matériaux, obligation de déclaration.</li>
+    <li><strong>Décider</strong> s'il faut isoler, et avec quels matériaux compatibles avec le mur.</li>
+    <li><strong>Déposer</strong> la déclaration préalable si elle est nécessaire, et la demande d'occupation du trottoir pour l'échafaudage.</li>
+    <li><strong>Comparer</strong> des devis détaillés, au même périmètre et au même taux de TVA.</li>
+    <li><strong>Réaliser</strong> par temps sec, puis conserver factures et attestations : voir <a href="/blog/vendre-maison-apres-travaux-documents-garanties/">les documents à garder après travaux</a>.</li>
+  </ol>
+  <p>
+    Chef de projet travaux hemea, je vous aide à cadrer le projet, à estimer une enveloppe et à consulter des entreprises auditées par hemea. <a href="/plans-visuels/">Des plans 2D et des vues 3D</a>, en option, aident à comparer les teintes et les finitions :
+    ce sont des plans et budgets indicatifs, établis pour un pré-chiffrage. Les travaux sont réalisés par les entreprises que vous retenez, et les paiements sont débloqués étape par étape depuis un compte séquestre hemea.
+  </p>
+</FicheConseil>
